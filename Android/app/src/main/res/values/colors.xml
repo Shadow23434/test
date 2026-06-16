@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Standard Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Colors -->
+    <color name="primary_blue">#FF2260FF</color>
+    <color name="primary_blue_2">#FF3B82F6</color>
+
+    <!-- Background Colors -->
+    <color name="light_blue_background">#FFECF1FF</color>
+    <color name="light_gray_background">#FFF5F5F5</color>
+    <color name="white_background">#FFFFFFFF</color>
+    <color name="light_blue_circle">#FFCAD6FF</color>
+
+    <!-- Text Colors -->
+    <color name="text_blue">#FF809CFF</color>
+    <color name="text_gray">#FF070707</color>
+
+    <!-- Accent Colors -->
+    <color name="gold_star">#FFFFD700</color>
+</resources>

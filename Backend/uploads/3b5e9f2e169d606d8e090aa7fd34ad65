@@ -1,0 +1,1001 @@
+﻿Order_ID,Date,Customer_Name,Region,Product_Category,Product_Name,Quantity,Unit_Price,Total_Amount
+1000,13-25-2025,Dang G ,,Điện tử,Tai nghe Sony,9,51.11,459.99
+1001,2025/13/40,Bui H ,Trung,Thời trang,Áo sơ mi,4,92.44,369.76
+1002,13-25-2025,Luu F#,Nam,Điện tử,TV Samsung,9,60.12,541.08
+1003,13-25-2025,Tran Thi B123,Bắc,Nội thất,Đèn ngủ,8,30.24,241.92
+1004,2024/15/07,Dang G ,Bắc,Thực phẩm,Gạo ST25,5,163.02,
+1005,2025/13/40,Le Van C!,Bắc,Điện tử,###,6,79.37,476.22
+1056,2025-03-26,Pham D,,Nội thất,Bàn gỗ,4,136.1,544.4
+1007,2024/09/03,Tran Thi B#,Nam,Thực phẩm,Gạo ST25,1,92.94,
+1008,13-25-2025,Dang G!,,Nội thất,Ghế sofa,4,113.27,453.08
+1009,13-25-2025,Nguyen Van A#,,Điện tử,Laptop Asus,3,64.05,192.15
+1010,13-25-2025,Le Van C ,Bắc,Nội thất,??,5,160.81,804.05
+1011,2025/13/40,Nguyen Van A,Trung,Văn phòng phẩm,Bút bi Thiên Long,N/A,54.55,error
+1012,08-16-2024,Dang G#,,Nội thất,Đèn ngủ,10,168.72,
+1013,03-24-2025,Bui H#,Bắc,Thời trang,Túi xách,4,188.68,754.72
+1014,2024-04-29,Le Van C#,Bắc,Điện tử,Tai nghe Sony,2,67.17,134.34
+1015,03/03/2024,Nguyen Van A#,Trung,Nội thất,Ghế sofa,6,164.92,989.52
+1016,2025/13/40,Pham D#,Bắc,Văn phòng phẩm,Sổ tay,5,148.41,742.05
+1017,2024/30/07,Pham D#,,Thực phẩm,Trà sữa chai,4,-10.5,-42.0
+1018,03/02/2024,Luu F@,,Điện tử,TV Samsung,9,missing,error
+1019,29/01/2024,Tran Thi B,Trung,Thực phẩm,Gạo ST25,7,138.92,972.44
+1020,2025/13/40,Do E#,Bắc,Văn phòng phẩm,Bút bi Thiên Long,5,181.37,906.85
+1042,2024-05-22,Bui H!,,Văn phòng phẩm,Sổ tay,10,24.59,245.9
+1022,2025-05-02,Le Van C ,,Thực phẩm,Nước mắm Nam Ngư,15,61.44,921.6
+1023,2025/13/40,Le Van C#,,Thực phẩm,Nước mắm Nam Ngư,3,146.58,439.74
+1088,2025/13/40,Dang G!,,Thực phẩm,Trà sữa chai,4,163.33,
+1025,03-16-2025,Bui H!,,Thực phẩm,Snack khoai tây,10,-10.5,-105.0
+1026,2025/13/40,Pham D!,Trung,Văn phòng phẩm,Sổ tay,7,36.35,254.45
+1027,12-09-2024,Luu F123,,Thời trang,Giày sneaker,9,203.31,1829.79
+1028,07-29-2024,Luu F123,Nam,Văn phòng phẩm,??,4,85.19,340.76
+1029,2025-02-24,Nguyen Van A123,Bắc,Điện tử,TV Samsung,1,62.34,62.34
+1030,2024/08/08,Do E!,Nam,Nội thất,Kệ tivi,5,44.83,224.15
+1031,2025/13/40,Tran Thi B!,Nam,Điện tử,Tai nghe Sony,4,62.83,251.32
+1032,2025/22/02,Do E!,Nam,Thực phẩm,Nước mắm Nam Ngư,9,27.02,
+1033,10-10-2024,Do E,,Thực phẩm,Gạo ST25,3,180.79,542.37
+1034,2025/13/40,Luu F!,Trung,Thời trang,Giày sneaker,17,110.95,1886.15
+1035,25/02/2025,Nguyen Van A ,Trung,Nội thất,Kệ tivi,6,194.67,
+1036,13-25-2025,Do E ,Trung,Thực phẩm,Trà sữa chai,5,198.4,992.0
+1037,13-25-2025,Do E,,Văn phòng phẩm,Kẹp giấy,8,21.94,
+1038,2025/04/02,Luu F123,Trung,Thực phẩm,Gạo ST25,5,199.54,997.7
+1039,10-25-2024,Nguyen Van A!,Trung,Điện tử,###,3,198.85,596.55
+1040,13-25-2025,Pham D123,,Thực phẩm,###,19,130.83,2485.77
+1041,13-25-2025,Nguyen Van A#,Trung,Nội thất,Ghế sofa,8,68.42,547.36
+1042,07/01/2024,Pham D123,Bắc,Văn phòng phẩm,Kẹp giấy,9,73.93,665.37
+1043,2025/13/40,Tran Thi B!,Bắc,Nội thất,Bàn gỗ,7,153.1,1071.7
+1044,2024/03/05,Le Van C#,Nam,Nội thất,Kệ tivi,6,184.15,1104.9
+1045,2025/13/40,Nguyen Van A@,Nam,Nội thất,Kệ tivi,3,88.09,
+1046,2024/09/03,Bui H!,Nam,Thời trang,Quần jeans,-5,143.74,-718.7
+1047,2025/13/40,Pham D ,Trung,Điện tử,Điện thoại Oppo,3,99.25,297.75
+1048,13-25-2025,Luu F ,Nam,Thực phẩm,Trà sữa chai,10,171.93,error
+1049,11-17-2024,Tran Thi B#,Trung,Thực phẩm,Snack khoai tây,9,140.65,1265.85
+1050,07-13-2024,Do E123,Bắc,Thời trang,Giày sneaker,6,169.43,1016.58
+1006,13-25-2025,Le Van C ,Bắc,Nội thất,Kệ tivi,8,108.4,867.2
+1084,21/01/2025,Tran Thi B123,Bắc,Điện tử,Tai nghe Sony,N/A,159.88,error
+1053,2025-02-08,Le Van C#,Bắc,Thực phẩm,Gạo ST25,5,72.22,361.1
+1054,21/12/2024,Nguyen Van A#,Trung,Thực phẩm,Nước mắm Nam Ngư,2,113.37,226.74
+1055,17/04/2025,Luu F!,,Văn phòng phẩm,Giấy A4,6,34.22,205.32
+1056,06-24-2024,Bui H!,Trung,Thực phẩm,,4,93.96,375.84
+1057,04-03-2024,Nguyen Van A123,Trung,Thời trang,Túi xách,5,155.41,777.05
+1058,2024-12-11,Le Van C!,Trung,Văn phòng phẩm,Kẹp giấy,8,46.83,374.64
+1059,03-20-2025,Bui H#,,Điện tử,Tai nghe Sony,7,42.33,296.31
+1060,07-21-2024,Nguyen Van A@,Nam,Thực phẩm,###,6,76.77,2601.63
+1061,2025/16/04,Nguyen Van A ,,Nội thất,Bàn gỗ,7,138.44,969.08
+1062,2024/14/11,Dang G!,Bắc,Văn phòng phẩm,Giấy A4,8,27.39,error
+1063,2024-12-10,Nguyen Van A,Bắc,Văn phòng phẩm,Bút bi Thiên Long,3,117.48,352.44
+1064,2024/11/12,Pham D#,Trung,Nội thất,Kệ tivi,-5,22.7,-113.5
+1065,13-25-2025,Dang G ,Bắc,Điện tử,Tai nghe Sony,8,71.0,568.0
+1066,2025/13/40,Nguyen Van A ,Nam,Nội thất,Ghế sofa,4,188.88,755.52
+1067,02-07-2025,Dang G#,,Thời trang,Áo sơ mi,8,78.65,629.2
+1068,13-25-2025,Le Van C123,Trung,Thời trang,Quần jeans,2,123.31,3166.95
+1069,2025/08/04,Dang G,,Nội thất,Đèn ngủ,2,150.19,300.38
+1070,2025/13/40,Le Van C@,Nam,Thực phẩm,Snack khoai tây,-5,172.11,
+1071,2024-07-25,Luu F!,,Thực phẩm,Trà sữa chai,2,72.74,145.48
+1025,2025/13/40,Tran Thi B ,Nam,Thực phẩm,Snack khoai tây,3,38.82,116.46
+1073,2025-03-29,Tran Thi B,,Văn phòng phẩm,Bút bi Thiên Long,5,84.33,421.65
+1074,18/02/2025,Do E ,Nam,Nội thất,Đèn ngủ,2,22.22,44.44
+1075,13-25-2025,Dang G@,,Nội thất,Ghế sofa,8,72.64,581.12
+1076,01-22-2025,Nguyen Van A@,,Thời trang,Quần jeans,10,137.87,1378.7
+1077,07/04/2025,Luu F ,Trung,Văn phòng phẩm,,9,199.19,1792.71
+1078,2025-03-01,Pham D#,,Thực phẩm,Nước mắm Nam Ngư,1,46.71,46.71
+1079,13-25-2025,Pham D#,,Thực phẩm,Snack khoai tây,6,71.59,1345.74
+1080,2024/15/10,Tran Thi B123,,Văn phòng phẩm,Sổ tay,7,98.63,690.41
+1081,03/12/2024,Tran Thi B!,,Nội thất,Bàn gỗ,5,119.23,596.15
+1096,2025/13/40,Luu F@,Trung,Nội thất,,10,54.65,546.5
+1083,13-25-2025,Luu F ,Bắc,Nội thất,Bàn gỗ,7,136.61,956.27
+1084,2024-03-13,Nguyen Van A!,,Thực phẩm,Snack khoai tây,4,32.64,130.56
+1085,2024/24/10,Luu F!,Bắc,Thực phẩm,Trà sữa chai,1,24.58,24.58
+1086,2024/31/08,Do E@,Nam,Văn phòng phẩm,###,3,24.77,
+1087,08-01-2024,Bui H,Nam,Thời trang,Quần jeans,10,134.15,1341.5
+1088,2024/12/06,Luu F@,Nam,Điện tử,Laptop Asus,7,69.06,483.42
+1089,2025/13/40,Do E!,,Thời trang,Quần jeans,10,148.36,1483.6
+1090,2025/13/40,Le Van C,Nam,Thực phẩm,Snack khoai tây,N/A,25.8,error
+1091,2025-04-23,Do E#,,Thực phẩm,??,9,191.35,
+1092,2025/13/40,Bui H ,Bắc,Nội thất,Kệ tivi,4,22.4,89.6
+1093,13-25-2025,Le Van C#,Trung,Nội thất,Ghế sofa,4,20.85,4818.15
+1094,30/04/2025,Dang G@,,Văn phòng phẩm,Giấy A4,9,147.51,1327.59
+1095,09/07/2024,Do E@,,Điện tử,Laptop Asus,10,140.24,
+1096,2025-03-07,Luu F,Nam,Thời trang,Quần jeans,2,44.43,88.86
+1097,13-25-2025,Luu F#,,Nội thất,Ghế sofa,3,106.42,319.26
+1098,2025/13/40,Le Van C@,,Văn phòng phẩm,Giấy A4,3,141.16,423.48
+1099,04-27-2024,Bui H#,,Nội thất,Kệ tivi,2,136.19,272.38
+1100,2025/13/40,Dang G ,Trung,Thời trang,Giày sneaker,6,60.43,362.58
+1101,07-19-2024,Dang G ,Trung,Văn phòng phẩm,Kẹp giấy,8,98.64,789.12
+1102,2024/02/09,Nguyen Van A@,Trung,Thời trang,Áo sơ mi,3,130.57,391.71
+1103,2025-01-06,Tran Thi B!,,Điện tử,Điện thoại Oppo,10,104.24,error
+1104,07/09/2024,Dang G#,Trung,Điện tử,Laptop Asus,3,31.19,93.57
+1028,04-12-2024,Do E#,,Thực phẩm,Trà sữa chai,1,24.06,24.06
+1106,27/07/2024,Pham D123,Nam,Nội thất,Kệ tivi,6,89.37,536.22
+1107,2025-03-11,Dang G123,,Nội thất,Đèn ngủ,-5,182.96,-914.8
+1108,20/09/2024,Pham D123,Bắc,Điện tử,Điện thoại Oppo,6,136.98,821.88
+1109,2024-06-22,Do E,,Văn phòng phẩm,Kẹp giấy,2,39.06,78.12
+1110,02-21-2024,Pham D#,,Nội thất,Ghế sofa,6,198.02,
+1111,13-25-2025,Le Van C!,,Thời trang,Túi xách,6,59.96,359.76
+1112,2024-02-27,Nguyen Van A#,Trung,Văn phòng phẩm,Kẹp giấy,9,39.0,351.0
+1113,2024/30/06,Bui H,Trung,Thời trang,??,2,45.84,91.68
+1114,13-25-2025,Nguyen Van A#,,Văn phòng phẩm,Sổ tay,1,199.57,
+1033,11/04/2025,Dang G@,Trung,Nội thất,Đèn ngủ,10,75.44,754.4
+1116,03-10-2024,Le Van C#,,Thực phẩm,,7,158.02,
+1117,06-06-2024,Tran Thi B@,Nam,Điện tử,Điện thoại Oppo,N/A,123.94,error
+1118,2024-09-26,Pham D@,Trung,Nội thất,Đèn ngủ,9,112.94,1016.46
+1119,2025/13/40,Dang G,Trung,Văn phòng phẩm,Sổ tay,1,174.22,174.22
+1120,13-25-2025,Luu F ,Nam,Thực phẩm,Snack khoai tây,3,34.73,104.19
+1035,22/02/2024,Nguyen Van A@,Bắc,Nội thất,None,8,69.57,556.56
+1122,2025/13/40,Pham D ,Nam,Nội thất,Bàn gỗ,9,43.89,4466.91
+1123,09-16-2024,Dang G#,,Thực phẩm,Nước mắm Nam Ngư,7,40.13,280.91
+1124,2025/13/40,Nguyen Van A!,,Thực phẩm,Trà sữa chai,2,183.06,366.12
+1125,2025/26/03,Luu F!,,Văn phòng phẩm,Bút bi Thiên Long,9,50.72,456.48
+1126,15/01/2025,Dang G ,,Văn phòng phẩm,Giấy A4,5,70.55,error
+1127,13-25-2025,Nguyen Van A!,,Thực phẩm,Trà sữa chai,6,58.73,352.38
+1128,2025/13/40,Bui H ,Nam,Điện tử,Laptop Asus,8,118.61,948.88
+1129,03/03/2025,Nguyen Van A ,Nam,Thời trang,Giày sneaker,10,32.51,325.1
+1130,05-17-2024,Pham D ,Trung,Thực phẩm,Trà sữa chai,3,39.48,error
+1131,13-25-2025,Dang G#,Bắc,Thực phẩm,Gạo ST25,8,179.64,1437.12
+1132,2024/11/05,Nguyen Van A ,Nam,Thực phẩm,Trà sữa chai,2,60.59,2726.87
+1133,2024-03-04,Dang G@,Bắc,Thực phẩm,Trà sữa chai,10,24.68,246.8
+1134,2024/11/10,Do E@,,Văn phòng phẩm,Giấy A4,1,154.62,154.62
+1135,2024-12-04,Do E,,Văn phòng phẩm,Bút bi Thiên Long,1,-10.5,-10.5
+1136,13-25-2025,Do E@,Bắc,Thực phẩm,Trà sữa chai,8,92.37,738.96
+1137,2024/11/04,Do E@,,Văn phòng phẩm,Kẹp giấy,4,missing,error
+1014,2024-11-04,Bui H#,Bắc,Nội thất,Bàn gỗ,4,108.92,435.68
+1139,09/10/2024,Nguyen Van A,,Văn phòng phẩm,Sổ tay,2,108.0,216.0
+1140,28/01/2024,Nguyen Van A#,Nam,Nội thất,Ghế sofa,5,32.7,163.5
+1141,2025/13/40,Dang G#,Nam,Thực phẩm,Trà sữa chai,7,184.81,1293.67
+1142,04-24-2024,Tran Thi B,Trung,Thực phẩm,Trà sữa chai,13,167.04,2171.52
+1143,15/03/2024,Le Van C ,,Nội thất,Kệ tivi,10,192.99,1929.9
+1144,2024/26/07,Luu F ,,Thực phẩm,Trà sữa chai,6,180.74,
+1145,09-30-2024,Bui H ,,Nội thất,Đèn ngủ,9,34.82,313.38
+1146,07-09-2024,Le Van C@,Trung,Điện tử,Tai nghe Sony,6,157.6,945.6
+1147,06/03/2024,Bui H#,Trung,Văn phòng phẩm,Sổ tay,5,182.59,error
+1148,13-25-2025,Do E ,Trung,Văn phòng phẩm,??,2,120.44,240.88
+1149,2024-10-14,Le Van C#,Nam,Thực phẩm,None,2,96.27,192.54
+1150,13-25-2025,Bui H,,Thực phẩm,Gạo ST25,8,36.67,293.36
+1151,2025/13/40,Nguyen Van A ,Bắc,Thực phẩm,,10,179.95,1799.5
+1152,2024/12/12,Do E@,Trung,Điện tử,TV Samsung,6,27.59,165.54
+1153,13-25-2025,Luu F,Trung,Thời trang,Túi xách,-5,115.4,error
+1154,01/04/2025,Le Van C,,Thực phẩm,###,8,340.08,2720.64
+1155,07-29-2024,Tran Thi B#,,Nội thất,Ghế sofa,3,199.64,598.92
+1156,23/02/2025,Pham D ,Trung,Điện tử,Laptop Asus,7,190.76,1335.32
+1089,2025-01-19,Le Van C!,,Văn phòng phẩm,Kẹp giấy,4,missing,error
+1158,2025/13/40,Luu F!,Nam,Thời trang,Túi xách,3,45.45,136.35
+1159,2025-02-23,Le Van C!,Nam,Thời trang,Quần jeans,4,32.26,129.04
+1160,05-25-2024,Le Van C@,,Văn phòng phẩm,Sổ tay,2,137.32,274.64
+1161,14/06/2024,Bui H ,Nam,Thời trang,Áo sơ mi,8,157.53,error
+1162,2025/13/40,Bui H@,Trung,Thời trang,,2,100.78,517.71
+1163,2025/13/40,Do E#,Trung,Văn phòng phẩm,###,4,181.94,727.76
+1016,2025/13/40,Bui H!,Nam,Nội thất,,8,missing,error
+1165,13-25-2025,Do E@,Nam,Nội thất,Kệ tivi,5,123.38,616.9
+1166,05/10/2024,Tran Thi B,,Nội thất,Đèn ngủ,3,30.69,92.07
+1167,2025/13/40,Le Van C ,,Văn phòng phẩm,,2,498.44,996.88
+1168,13-25-2025,Nguyen Van A,Bắc,Văn phòng phẩm,,8,151.87,1214.96
+1169,10/02/2024,Dang G#,Nam,Điện tử,TV Samsung,7,28.06,196.42
+1170,2024/18/09,Do E@,Trung,Nội thất,Bàn gỗ,3,191.35,574.05
+1171,2025/13/40,Tran Thi B!,,Văn phòng phẩm,Sổ tay,4,133.94,535.76
+1172,29/02/2024,Nguyen Van A,Bắc,Nội thất,Bàn gỗ,9,118.31,1064.79
+1173,2024/10/06,Nguyen Van A,,Điện tử,Tai nghe Sony,-5,164.32,
+1174,2024/05/09,Tran Thi B123,Nam,Thực phẩm,,3,128.56,385.68
+1175,13-25-2025,Do E@,,Nội thất,Bàn gỗ,9,23.74,213.66
+1023,2024-01-12,Le Van C@,Trung,Thực phẩm,Gạo ST25,N/A,-10.5,error
+1177,2024/20/03,Tran Thi B ,,Thực phẩm,Nước mắm Nam Ngư,3,99.22,297.66
+1178,13-25-2025,Pham D#,,Nội thất,Đèn ngủ,10,81.88,818.8
+1179,13-25-2025,Le Van C ,Trung,Nội thất,Ghế sofa,8,153.49,
+1180,13-25-2025,Bui H#,,Thực phẩm,Nước mắm Nam Ngư,10,100.31,1003.1
+1181,13-25-2025,Nguyen Van A!,Bắc,Nội thất,Bàn gỗ,16,90.41,1446.56
+1182,2024/19/12,Tran Thi B123,Nam,Thời trang,Quần jeans,1,26.52,
+1183,03-30-2025,Tran Thi B,Trung,Nội thất,Bàn gỗ,9,69.39,624.51
+1184,2025/10/03,Tran Thi B@,Bắc,Điện tử,Tai nghe Sony,5,89.93,449.65
+1185,2024/02/04,Nguyen Van A123,Bắc,Thời trang,Giày sneaker,8,27.86,222.88
+1186,17/07/2024,Do E@,Nam,Thời trang,Túi xách,6,143.91,863.46
+1187,13-25-2025,Dang G!,,Thực phẩm,Nước mắm Nam Ngư,4,42.87,2644.57
+1188,2025/13/40,Do E,,Thời trang,Áo sơ mi,3,137.06,411.18
+1189,05-15-2025,Tran Thi B123,Trung,Nội thất,Bàn gỗ,1,90.57,90.57
+1190,10-13-2024,Nguyen Van A!,Bắc,Nội thất,Đèn ngủ,3,158.27,474.81
+1191,06-02-2024,Nguyen Van A#,Trung,Điện tử,Điện thoại Oppo,6,184.94,
+1192,13-25-2025,Nguyen Van A123,,Điện tử,,5,150.07,750.35
+1193,2024-03-31,Le Van C#,Nam,Điện tử,None,3,129.76,389.28
+1194,2025/13/40,Tran Thi B123,Nam,Nội thất,Đèn ngủ,2,172.36,452.66
+1195,2025/13/40,Luu F#,,Điện tử,Điện thoại Oppo,2,-10.5,-21.0
+1196,01-15-2024,Nguyen Van A!,Bắc,Điện tử,TV Samsung,3,89.08,267.24
+1197,2025/08/02,Dang G#,Trung,Điện tử,Laptop Asus,7,106.03,742.21
+1198,2025/30/03,Bui H#,Nam,Điện tử,Laptop Asus,9,33.59,302.31
+1199,13-25-2025,Dang G@,Bắc,Văn phòng phẩm,Sổ tay,9,192.8,1735.2
+1200,2025-01-05,Dang G!,Nam,Văn phòng phẩm,Sổ tay,5,110.36,551.8
+1201,14/07/2024,Dang G123,Bắc,Thực phẩm,Snack khoai tây,1,46.15,error
+1202,13-25-2025,Dang G#,Nam,Nội thất,Đèn ngủ,4,28.92,115.68
+1203,2024/11/10,Pham D ,Nam,Thực phẩm,Trà sữa chai,4,149.33,597.32
+1204,23/06/2024,Le Van C123,,Thời trang,??,4,-10.5,
+1205,2025/13/40,Tran Thi B@,,Thực phẩm,Nước mắm Nam Ngư,8,33.59,268.72
+1206,2025/13/40,Tran Thi B#,,Thực phẩm,Gạo ST25,1,136.09,136.09
+1207,2024-10-16,Tran Thi B123,Nam,Điện tử,TV Samsung,10,183.65,1836.5
+1208,13-25-2025,Pham D ,,Điện tử,Điện thoại Oppo,10,131.21,1312.1
+1209,01-18-2024,Nguyen Van A ,Bắc,Thực phẩm,Nước mắm Nam Ngư,10,42.12,421.2
+1210,18/12/2024,Luu F!,,Điện tử,###,N/A,26.09,error
+1211,13-25-2025,Le Van C ,,Nội thất,Đèn ngủ,6,47.15,282.9
+1212,2024/28/08,Do E123,Bắc,Nội thất,Ghế sofa,6,48.09,288.54
+1213,06-09-2024,Dang G,,Văn phòng phẩm,Giấy A4,8,157.44,1259.52
+1024,13-25-2025,Dang G!,,Văn phòng phẩm,Sổ tay,9,199.63,1796.67
+1215,27/10/2024,Nguyen Van A,Bắc,Điện tử,Laptop Asus,9,186.22,1675.98
+1216,02/06/2024,Bui H!,Nam,Nội thất,Kệ tivi,9,165.06,1485.54
+1217,2025/09/02,Pham D123,Bắc,Điện tử,Điện thoại Oppo,10,132.94,1329.4
+1218,04/12/2024,Le Van C@,Nam,Nội thất,Ghế sofa,4,32.8,
+1219,2024-09-25,Luu F,,Thực phẩm,Trà sữa chai,8,71.51,572.08
+1220,30/08/2024,Nguyen Van A,,Nội thất,Kệ tivi,2,178.18,356.36
+1221,07-26-2024,Do E@,Trung,Thời trang,Túi xách,2,91.34,
+1222,2025/04/01,Dang G ,,Nội thất,Kệ tivi,8,167.74,1341.92
+1223,2024-11-24,Tran Thi B123,Bắc,Nội thất,None,9,168.91,1520.19
+1224,13-25-2025,Le Van C@,Trung,Thực phẩm,Trà sữa chai,7,179.26,1254.82
+1225,02-10-2024,Le Van C,Nam,Thực phẩm,Gạo ST25,6,92.15,552.9
+1226,2025/13/40,Tran Thi B!,,Thời trang,Quần jeans,10,158.92,1589.2
+1227,13-25-2025,Le Van C,Nam,Thực phẩm,Trà sữa chai,2,128.44,256.88
+1228,2025/13/40,Bui H ,Nam,Thực phẩm,Trà sữa chai,6,58.98,353.88
+1229,2024/08/04,Bui H#,,Văn phòng phẩm,###,2,171.24,342.48
+1230,2024/16/03,Le Van C ,Bắc,Văn phòng phẩm,Kẹp giấy,4,55.65,222.6
+1231,14/08/2024,Pham D@,Trung,Thực phẩm,Snack khoai tây,5,39.8,199.0
+1232,2024/24/12,Do E,,Điện tử,Laptop Asus,3,74.21,222.63
+1233,20/07/2024,Pham D,Bắc,Điện tử,Laptop Asus,3,169.45,508.35
+1234,2025/30/04,Dang G#,Bắc,Thực phẩm,Gạo ST25,3,123.41,370.23
+1235,2025/13/40,Tran Thi B#,,Thực phẩm,Nước mắm Nam Ngư,4,122.57,490.28
+1236,02-08-2025,Luu F@,Nam,Văn phòng phẩm,Kẹp giấy,5,194.37,error
+1237,13-25-2025,Pham D,,Thực phẩm,Trà sữa chai,-5,missing,error
+1088,2025/13/40,Dang G123,Nam,Thực phẩm,Snack khoai tây,4,94.76,379.04
+1239,13-25-2025,Le Van C ,Nam,Văn phòng phẩm,Sổ tay,N/A,84.58,error
+1240,10-11-2024,Nguyen Van A!,,Văn phòng phẩm,Giấy A4,8,116.35,930.8
+1241,2024/28/05,Le Van C ,Bắc,Thời trang,Quần jeans,10,68.74,687.4
+1242,13-25-2025,Dang G#,,Thực phẩm,Trà sữa chai,N/A,166.91,error
+1243,2024/14/05,Luu F!,Nam,Nội thất,Kệ tivi,3,183.58,
+1244,2025-02-24,Dang G#,Bắc,Thời trang,Túi xách,7,22.41,1495.62
+1245,13-25-2025,Nguyen Van A#,,Điện tử,Điện thoại Oppo,6,134.77,808.62
+1246,2024/11/08,Dang G@,Bắc,Văn phòng phẩm,Giấy A4,3,86.22,258.66
+1247,10-29-2024,Luu F!,,Điện tử,Tai nghe Sony,4,37.99,151.96
+1248,10/08/2024,Le Van C!,,Thực phẩm,Trà sữa chai,N/A,192.69,error
+1249,2025/13/40,Dang G!,,Văn phòng phẩm,Giấy A4,9,missing,error
+1250,19/02/2025,Luu F#,Nam,Văn phòng phẩm,Sổ tay,2,46.44,92.88
+1251,13-25-2025,Dang G,Bắc,Nội thất,Bàn gỗ,7,64.32,450.24
+1252,28/04/2025,Tran Thi B#,Trung,Nội thất,Bàn gỗ,4,61.63,246.52
+1253,2025/13/40,Nguyen Van A123,,Nội thất,Bàn gỗ,6,189.13,1134.78
+1254,2025/18/01,Nguyen Van A!,Nam,Điện tử,Tai nghe Sony,1,93.19,93.19
+1255,13-25-2025,Nguyen Van A@,Trung,Điện tử,Điện thoại Oppo,4,187.33,2683.45
+1005,2024/02/01,Dang G!,Bắc,Thời trang,Túi xách,6,329.63,1977.78
+1257,13-25-2025,Nguyen Van A ,,Nội thất,Bàn gỗ,5,272.77,1363.85
+1258,02-22-2025,Le Van C123,,Nội thất,Đèn ngủ,6,179.41,1076.46
+1259,08-19-2024,Tran Thi B,Nam,Thực phẩm,Snack khoai tây,2,177.6,355.2
+1260,13-25-2025,Luu F123,Nam,Văn phòng phẩm,Bút bi Thiên Long,2,154.82,309.64
+1261,05-04-2025,Do E!,Trung,Điện tử,Laptop Asus,9,149.05,1341.45
+1262,2025/13/40,Dang G#,Trung,Nội thất,Đèn ngủ,5,89.7,448.5
+1263,2025/13/40,Do E!,Trung,Điện tử,Điện thoại Oppo,8,26.75,214.0
+1264,2025/02/02,Nguyen Van A#,,Thực phẩm,Trà sữa chai,3,40.62,121.86
+1038,13-25-2025,Tran Thi B!,Nam,Nội thất,Bàn gỗ,4,184.07,736.28
+1266,13-25-2025,Tran Thi B,Trung,Nội thất,Đèn ngủ,N/A,100.77,error
+1267,2024-09-18,Dang G ,Bắc,Nội thất,Ghế sofa,2,153.93,error
+1268,01-13-2025,Luu F!,Trung,Điện tử,TV Samsung,5,178.28,891.4
+1269,13-25-2025,Do E#,Bắc,Nội thất,Bàn gỗ,4,94.05,960.1
+1270,2025-03-16,Pham D ,,Nội thất,Đèn ngủ,3,169.45,508.35
+1271,2025/13/40,Le Van C123,,Văn phòng phẩm,Giấy A4,2,missing,error
+1088,2024/13/08,Tran Thi B!,Nam,Nội thất,Đèn ngủ,1,25.1,25.1
+1273,2025-01-27,Luu F,,Thực phẩm,,4,-10.5,-42.0
+1274,2025/19/02,Nguyen Van A@,,Văn phòng phẩm,Sổ tay,3,48.21,144.63
+1275,2024/01/03,Bui H,Nam,Điện tử,TV Samsung,6,188.24,1129.44
+1276,2024/28/11,Nguyen Van A,Bắc,Nội thất,Bàn gỗ,7,159.65,error
+1277,2025/13/40,Pham D!,Trung,Văn phòng phẩm,Kẹp giấy,10,56.02,560.2
+1278,2024/09/11,Do E ,Bắc,Thực phẩm,Nước mắm Nam Ngư,N/A,69.09,error
+1279,2025/13/40,Tran Thi B@,Bắc,Nội thất,###,10,-10.5,4282.98
+1280,02/03/2024,Do E,,Thời trang,Túi xách,3,187.44,562.32
+1281,29/01/2025,Nguyen Van A123,Nam,Thực phẩm,Trà sữa chai,4,179.41,717.64
+1282,04-07-2025,Bui H,Nam,Văn phòng phẩm,Giấy A4,4,missing,error
+1283,2024/20/02,Dang G,,Thời trang,Quần jeans,6,87.89,527.34
+1284,13-25-2025,Do E@,Nam,Văn phòng phẩm,Bút bi Thiên Long,N/A,177.7,error
+1285,02-27-2025,Dang G#,,Văn phòng phẩm,Giấy A4,-5,163.87,
+1286,2025/13/40,Dang G!,Trung,Thực phẩm,Snack khoai tây,7,101.31,
+1287,2024-08-25,Le Van C ,Trung,Văn phòng phẩm,Kẹp giấy,8,76.33,610.64
+1288,13-25-2025,Dang G,Nam,Điện tử,TV Samsung,10,242.81,2428.1
+1289,2024/03/11,Pham D!,Nam,Thực phẩm,Trà sữa chai,6,128.7,772.2
+1290,2025/13/40,Bui H@,Trung,Nội thất,Ghế sofa,5,152.9,error
+1089,04/01/2025,Le Van C123,Bắc,Điện tử,TV Samsung,3,141.87,425.61
+1292,19/04/2025,Tran Thi B,Bắc,Thời trang,Túi xách,3,36.6,109.8
+1021,07-05-2024,Do E,Trung,Văn phòng phẩm,Sổ tay,4,169.62,678.48
+1294,2025/13/40,Tran Thi B,,Văn phòng phẩm,Sổ tay,1,25.23,25.23
+1295,2025/13/40,Nguyen Van A123,,Thực phẩm,Snack khoai tây,2,104.52,209.04
+1296,2024-04-11,Nguyen Van A!,,Điện tử,,10,95.47,954.7
+1297,01/08/2024,Luu F#,,Điện tử,Laptop Asus,6,124.11,744.66
+1046,2024/15/07,Pham D123,Nam,Điện tử,###,10,-10.5,-105.0
+1299,13-25-2025,Tran Thi B,,Nội thất,Đèn ngủ,3,147.23,
+1300,13-25-2025,Dang G,Trung,Văn phòng phẩm,,N/A,136.23,error
+1301,02-04-2024,Dang G!,,Nội thất,Ghế sofa,6,81.04,486.24
+1302,06-10-2024,Bui H@,Trung,Thời trang,Quần jeans,1,106.99,106.99
+1303,03-15-2024,Nguyen Van A123,Bắc,Nội thất,Ghế sofa,2,154.07,308.14
+1304,2025/13/40,Pham D123,Trung,Văn phòng phẩm,Sổ tay,4,199.81,799.24
+1305,2024/07/05,Do E#,,Điện tử,??,5,158.58,4677.37
+1074,16/01/2025,Bui H@,Bắc,Văn phòng phẩm,Giấy A4,8,191.87,1534.96
+1307,10-17-2024,Luu F#,Nam,Thời trang,Giày sneaker,9,104.62,941.58
+1308,07-29-2024,Do E ,,Điện tử,Điện thoại Oppo,10,89.14,891.4
+1309,13-25-2025,Do E!,,Thời trang,Áo sơ mi,2,141.77,error
+1310,19/02/2025,Le Van C,Nam,Thực phẩm,Snack khoai tây,5,171.25,856.25
+1311,2025-01-02,Do E!,,Điện tử,Tai nghe Sony,1,139.61,139.61
+1312,2025/13/40,Pham D ,,Điện tử,Điện thoại Oppo,8,54.14,433.12
+1313,2025/30/04,Luu F,Trung,Thực phẩm,Gạo ST25,3,76.27,228.81
+1314,2025/13/40,Luu F,Trung,Thời trang,Áo sơ mi,3,158.09,731.61
+1315,2025-02-24,Luu F,,Thời trang,###,3,40.89,
+1316,2024-04-26,Tran Thi B123,,Nội thất,Bàn gỗ,N/A,183.94,error
+1317,2025/13/40,Bui H!,Bắc,Điện tử,,8,166.56,1332.48
+1318,13-25-2025,Nguyen Van A#,,Thời trang,Áo sơ mi,5,87.49,
+1319,2024/16/08,Nguyen Van A ,Nam,Điện tử,Điện thoại Oppo,4,170.11,
+1320,12/05/2024,Dang G,,Thực phẩm,Snack khoai tây,6,31.95,191.7
+1321,2024/05/04,Pham D!,Nam,Nội thất,Đèn ngủ,5,121.37,606.85
+1322,13-25-2025,Bui H123,Trung,Điện tử,Laptop Asus,2,23.34,46.68
+1029,2025-04-17,Tran Thi B,Bắc,Thực phẩm,Nước mắm Nam Ngư,4,42.04,516.52
+1324,13-25-2025,Nguyen Van A@,,Nội thất,None,1,132.58,132.58
+1325,16/11/2024,Nguyen Van A!,Trung,Thực phẩm,Gạo ST25,8,-10.5,-84.0
+1326,07-28-2024,Do E!,Bắc,Thời trang,Áo sơ mi,5,28.47,142.35
+1327,13-25-2025,Bui H@,,Điện tử,Điện thoại Oppo,1,46.68,46.68
+1328,29/01/2025,Luu F@,,Văn phòng phẩm,Kẹp giấy,8,147.28,1178.24
+1329,2025/13/40,Nguyen Van A123,Bắc,Văn phòng phẩm,Kẹp giấy,9,41.79,376.11
+1330,2024-04-17,Luu F#,Bắc,Thời trang,Giày sneaker,1,28.55,28.55
+1331,2025/13/40,Tran Thi B!,,Thực phẩm,Snack khoai tây,8,20.65,165.2
+1332,2024-09-08,Dang G ,Trung,Nội thất,Đèn ngủ,N/A,missing,error
+1333,25/10/2024,Do E!,Bắc,Văn phòng phẩm,Giấy A4,4,179.8,719.2
+1334,03-02-2024,Tran Thi B@,,Điện tử,Điện thoại Oppo,1,65.15,65.15
+1335,03-21-2024,Dang G!,,Nội thất,Kệ tivi,10,28.62,
+1336,2024-09-06,Tran Thi B@,,Văn phòng phẩm,Kẹp giấy,4,107.47,
+1337,13-25-2025,Bui H ,Bắc,Điện tử,,7,141.89,
+1006,13-25-2025,Dang G#,,Thực phẩm,Nước mắm Nam Ngư,10,111.4,1114.0
+1339,2024/16/11,Pham D,Trung,Văn phòng phẩm,Giấy A4,7,150.61,
+1340,2025/13/40,Le Van C ,,Văn phòng phẩm,Giấy A4,7,78.82,551.74
+1341,2025/13/40,Luu F ,Bắc,Văn phòng phẩm,Bút bi Thiên Long,7,95.41,667.87
+1342,2025/13/40,Nguyen Van A123,,Thời trang,Quần jeans,1,23.0,23.0
+1343,08-26-2024,Nguyen Van A,Bắc,Thời trang,Quần jeans,2,140.91,281.82
+1344,2025-01-16,Nguyen Van A@,Trung,Điện tử,Tai nghe Sony,-5,178.13,error
+1345,03/04/2025,Bui H@,,Thời trang,Quần jeans,3,106.99,320.97
+1346,13-25-2025,Do E#,Bắc,Văn phòng phẩm,,10,199.49,1994.9
+1347,04-02-2024,Do E!,Trung,Điện tử,Laptop Asus,5,24.73,123.65
+1348,2025/13/40,Tran Thi B ,,Văn phòng phẩm,Kẹp giấy,8,120.37,962.96
+1349,2025-02-01,Tran Thi B@,,Điện tử,TV Samsung,-5,25.58,
+1350,26/09/2024,Le Van C123,,Nội thất,Bàn gỗ,8,144.31,1154.48
+1351,02-15-2025,Tran Thi B@,Nam,Nội thất,Ghế sofa,2,169.62,339.24
+1352,13-25-2025,Luu F@,Bắc,Nội thất,Ghế sofa,4,22.86,error
+1353,2025/13/40,Dang G@,,Điện tử,Laptop Asus,8,66.17,529.36
+1354,13-25-2025,Pham D ,Trung,Thực phẩm,Gạo ST25,-5,62.04,error
+1355,2025/13/40,Pham D#,Nam,Điện tử,None,7,59.05,
+1356,13-25-2025,Dang G#,Trung,Thời trang,Áo sơ mi,10,105.0,1050.0
+1357,2025/20/04,Nguyen Van A#,Trung,Thời trang,Giày sneaker,5,136.04,error
+1358,13-25-2025,Nguyen Van A!,Trung,Nội thất,Đèn ngủ,1,29.63,error
+1043,2024/03/08,Dang G,,Điện tử,Điện thoại Oppo,10,151.75,1517.5
+1002,2024-05-17,Do E,Bắc,Thực phẩm,Gạo ST25,10,64.85,648.5
+1361,08/05/2024,Dang G ,Nam,Văn phòng phẩm,Sổ tay,6,27.53,165.18
+1076,26/01/2024,Dang G#,Trung,Thực phẩm,Gạo ST25,1,142.21,142.21
+1363,2025/13/40,Pham D!,,Văn phòng phẩm,Kẹp giấy,9,137.15,error
+1364,2025/13/40,Do E@,,Thời trang,Giày sneaker,4,-10.5,-42.0
+1365,2024/10/07,Tran Thi B ,,Điện tử,TV Samsung,2,103.9,
+1366,13-25-2025,Tran Thi B123,,Thời trang,Giày sneaker,10,104.69,1046.9
+1367,06-11-2024,Le Van C123,,Thực phẩm,Snack khoai tây,4,75.77,303.08
+1368,2025-04-06,Pham D!,,Điện tử,Tai nghe Sony,4,126.78,507.12
+1369,2024-10-15,Luu F#,,Thời trang,Túi xách,-5,167.29,-836.45
+1370,2024/01/12,Pham D#,,Thời trang,Giày sneaker,8,106.48,851.84
+1371,2024/10/09,Tran Thi B@,Nam,Điện tử,Điện thoại Oppo,8,115.83,926.64
+1372,2024/10/03,Nguyen Van A@,,Thực phẩm,Trà sữa chai,3,95.55,286.65
+1373,13-25-2025,Do E@,Trung,Thực phẩm,Snack khoai tây,8,129.87,1038.96
+1374,23/07/2024,Dang G!,,Điện tử,??,8,111.18,889.44
+1375,2025/13/40,Do E,Trung,Nội thất,Đèn ngủ,1,missing,
+1034,04-11-2024,Do E#,,Thời trang,Giày sneaker,8,40.69,
+1048,08-24-2024,Le Van C@,Bắc,Thực phẩm,Gạo ST25,1,158.23,158.23
+1378,2024/04/01,Pham D!,,Thời trang,Túi xách,11,187.41,2061.51
+1379,2025/13/40,Tran Thi B!,,Thời trang,None,7,175.67,1282.67
+1380,2025/13/40,Pham D#,,Nội thất,Kệ tivi,6,188.79,1132.74
+1381,2024/31/05,Bui H!,Nam,Nội thất,Đèn ngủ,1,101.78,101.78
+1382,2025/26/02,Bui H#,,Văn phòng phẩm,Kẹp giấy,4,168.72,674.88
+1383,2024/01/07,Dang G ,Trung,Thực phẩm,Snack khoai tây,5,121.1,605.5
+1384,13-25-2025,Pham D#,,Thời trang,Túi xách,1,78.37,78.37
+1385,2025/03/02,Bui H!,Trung,Thực phẩm,Gạo ST25,-5,137.92,-689.6
+1386,2024-03-12,Nguyen Van A#,,Thực phẩm,Trà sữa chai,9,112.53,1798.04
+1387,13-25-2025,Bui H!,Trung,Thực phẩm,Gạo ST25,9,68.07,612.63
+1388,2025/13/40,Dang G,Bắc,Thực phẩm,Trà sữa chai,7,112.24,785.68
+1389,23/03/2025,Pham D!,,Điện tử,TV Samsung,1,121.73,121.73
+1390,13-25-2025,Do E123,,Thời trang,Giày sneaker,8,71.53,
+1391,2024/15/10,Do E#,Bắc,Thời trang,Quần jeans,1,28.5,28.5
+1392,13-25-2025,Nguyen Van A@,,Văn phòng phẩm,Giấy A4,-5,25.56,-127.8
+1393,2025/13/40,Pham D#,,Điện tử,TV Samsung,2,52.6,105.2
+1394,2025/13/40,Pham D,,Văn phòng phẩm,Sổ tay,2,208.75,417.5
+1395,06-15-2024,Luu F!,,Nội thất,??,3,132.3,396.9
+1396,2025/13/40,Bui H!,Trung,Thời trang,Giày sneaker,3,84.75,535.75
+1397,2025/24/03,Dang G#,Trung,Điện tử,Tai nghe Sony,10,35.89,358.9
+1398,2025/28/04,Do E@,Trung,Văn phòng phẩm,Giấy A4,1,73.9,723.37
+1399,2025/10/04,Nguyen Van A@,,Văn phòng phẩm,Bút bi Thiên Long,9,107.2,4342.82
+1400,04-20-2024,Nguyen Van A123,Bắc,Nội thất,None,1,151.05,151.05
+1401,08/08/2024,Luu F!,Trung,Nội thất,Kệ tivi,7,140.2,981.4
+1402,2024/06/07,Luu F,,Nội thất,Kệ tivi,9,122.76,1104.84
+1403,08-12-2024,Dang G@,Nam,Thời trang,Áo sơ mi,4,80.68,
+1001,06-12-2024,Do E!,,Nội thất,Ghế sofa,5,66.71,333.55
+1405,2024-08-20,Pham D!,,Thời trang,Túi xách,N/A,139.02,error
+1083,13-25-2025,Do E#,Nam,Điện tử,None,7,60.27,421.89
+1407,13-25-2025,Luu F123,Trung,Thời trang,Giày sneaker,2,85.17,170.34
+1038,15/12/2024,Luu F#,Trung,Thực phẩm,Snack khoai tây,7,22.92,160.44
+1409,13-25-2025,Dang G,,Điện tử,??,10,84.61,846.1
+1410,2024/11/07,Tran Thi B#,,Nội thất,Bàn gỗ,5,-10.5,
+1411,01-31-2025,Pham D,Bắc,Điện tử,TV Samsung,10,35.73,357.3
+1412,2024/13/06,Dang G,Trung,Thực phẩm,Trà sữa chai,2,81.53,163.06
+1413,2024/29/04,Le Van C123,Nam,Văn phòng phẩm,,6,59.36,error
+1414,12-25-2024,Do E ,,Văn phòng phẩm,Sổ tay,4,89.83,359.32
+1415,2024/02/03,Le Van C#,,Nội thất,Bàn gỗ,10,45.3,
+1416,2024-02-16,Pham D#,Nam,Văn phòng phẩm,Giấy A4,10,76.25,762.5
+1417,25/04/2025,Luu F123,,Nội thất,Ghế sofa,2,missing,error
+1418,2024-08-14,Nguyen Van A,Bắc,Nội thất,Đèn ngủ,10,172.99,1729.9
+1419,24/08/2024,Nguyen Van A,Bắc,Thực phẩm,Snack khoai tây,7,80.47,563.29
+1420,2025/13/40,Pham D123,,Văn phòng phẩm,Kẹp giấy,2,147.75,295.5
+1421,24/02/2025,Luu F ,Bắc,Thời trang,,9,194.7,1752.3
+1422,31/08/2024,Nguyen Van A@,Trung,Văn phòng phẩm,Giấy A4,2,65.6,131.2
+1423,2025/13/40,Pham D,Bắc,Thời trang,Giày sneaker,2,63.12,126.24
+1424,2024/01/11,Do E123,,Điện tử,Điện thoại Oppo,7,43.75,306.25
+1425,26/07/2024,Nguyen Van A!,Trung,Nội thất,Bàn gỗ,N/A,154.59,error
+1426,02-18-2024,Le Van C!,,Nội thất,Kệ tivi,5,137.27,686.35
+1427,2024/20/12,Bui H ,,Thời trang,,5,101.95,509.75
+1428,2024/20/06,Do E123,,Thời trang,Giày sneaker,-5,195.73,-978.65
+1429,2025/30/03,Le Van C!,Bắc,Nội thất,Bàn gỗ,7,56.91,398.37
+1430,2024/15/09,Pham D ,Nam,Thời trang,,9,22.58,203.22
+1431,13-25-2025,Nguyen Van A#,Nam,Thời trang,Quần jeans,10,27.14,
+1432,2024-03-11,Tran Thi B@,,Văn phòng phẩm,Bút bi Thiên Long,3,131.61,394.83
+1433,11/03/2025,Luu F#,,Thời trang,Áo sơ mi,9,158.05,error
+1434,20/03/2024,Bui H,,Thời trang,Quần jeans,2,101.09,202.18
+1435,13-25-2025,Bui H@,,Thời trang,Quần jeans,3,95.71,287.13
+1436,2025/13/40,Pham D ,,Nội thất,Đèn ngủ,-5,152.92,-764.6
+1437,12/01/2024,Luu F,,Nội thất,None,8,77.47,619.76
+1438,2025/13/40,Bui H123,,Điện tử,Laptop Asus,1,72.26,72.26
+1439,25/06/2024,Bui H,,Thực phẩm,None,6,missing,error
+1440,2025/12/04,Nguyen Van A!,,Điện tử,Điện thoại Oppo,10,131.89,1318.9
+1441,2024/10/04,Bui H123,,Nội thất,Đèn ngủ,7,173.8,1216.6
+1442,2025/13/40,Bui H123,Nam,Văn phòng phẩm,Kẹp giấy,8,125.56,1004.48
+1443,08-22-2024,Luu F123,Trung,Văn phòng phẩm,###,9,78.97,1618.68
+1444,2024/13/10,Pham D123,Bắc,Nội thất,,3,33.02,99.06
+1445,04-29-2025,Le Van C@,,Nội thất,Đèn ngủ,7,152.95,1070.65
+1067,2024-04-18,Nguyen Van A,Bắc,Điện tử,TV Samsung,9,87.78,2638.65
+1053,08/01/2024,Pham D@,,Thời trang,Quần jeans,5,146.84,734.2
+1448,2024-01-31,Nguyen Van A#,Trung,Thời trang,Quần jeans,5,45.4,227.0
+1449,13-25-2025,Bui H#,Trung,Thực phẩm,Nước mắm Nam Ngư,10,170.57,1705.7
+1450,2024/12/11,Pham D ,Trung,Điện tử,Điện thoại Oppo,3,-10.5,-31.5
+1451,02/05/2024,Do E ,Nam,Điện tử,None,N/A,176.81,error
+1452,13-25-2025,Luu F123,,Điện tử,TV Samsung,1,27.79,27.79
+1453,2025/13/40,Bui H!,Nam,Điện tử,Laptop Asus,5,83.84,error
+1454,2024-04-19,Dang G123,Trung,Văn phòng phẩm,,1,82.02,
+1455,13/10/2024,Luu F,,Thời trang,Quần jeans,3,-10.5,-31.5
+1041,13-25-2025,Le Van C#,Nam,Thời trang,Áo sơ mi,8,157.38,1259.04
+1457,08/02/2024,Dang G123,Bắc,Điện tử,Tai nghe Sony,7,77.17,540.19
+1458,05-05-2025,Le Van C!,,Thời trang,Giày sneaker,7,191.85,1342.95
+1459,13-25-2025,Tran Thi B ,Nam,Nội thất,Bàn gỗ,3,26.54,79.62
+1460,09-21-2024,Tran Thi B!,,Điện tử,Tai nghe Sony,N/A,113.99,error
+1461,2025-03-15,Do E,Nam,Văn phòng phẩm,Giấy A4,5,28.56,142.8
+1462,21/04/2025,Nguyen Van A@,,Thực phẩm,Gạo ST25,8,59.61,476.88
+1463,2025-03-19,Tran Thi B!,,Nội thất,Bàn gỗ,6,38.88,233.28
+1464,2025/13/40,Dang G#,Bắc,Thời trang,Áo sơ mi,10,missing,error
+1465,2025/13/40,Dang G@,,Thực phẩm,Nước mắm Nam Ngư,7,91.11,
+1466,2024-06-12,Nguyen Van A ,Trung,Điện tử,Laptop Asus,7,115.52,369.48
+1467,04-05-2024,Dang G,,Thời trang,Áo sơ mi,9,136.96,1232.64
+1468,2025/13/40,Le Van C ,Nam,Nội thất,Bàn gỗ,6,163.16,978.96
+1469,11-30-2024,Luu F,,Nội thất,Ghế sofa,10,129.71,1297.1
+1470,2024-06-08,Le Van C123,,Điện tử,Điện thoại Oppo,5,102.96,514.8
+1471,2025/13/40,Nguyen Van A,Bắc,Điện tử,Điện thoại Oppo,2,96.38,192.76
+1472,02-15-2025,Le Van C!,Trung,Thời trang,,8,39.18,
+1473,29/05/2024,Le Van C123,,Nội thất,Bàn gỗ,10,189.32,1893.2
+1474,13-25-2025,Le Van C@,Nam,Nội thất,Đèn ngủ,9,87.05,783.45
+1475,2024-03-31,Bui H123,Bắc,Văn phòng phẩm,Sổ tay,2,73.8,
+1013,30/03/2025,Tran Thi B123,,Thời trang,Túi xách,6,164.35,986.1
+1477,2024/17/06,Bui H,Trung,Điện tử,Tai nghe Sony,N/A,172.69,error
+1478,13-25-2025,Pham D,Trung,Thực phẩm,Nước mắm Nam Ngư,7,123.07,861.49
+1479,07/11/2024,Pham D!,Bắc,Thực phẩm,Gạo ST25,8,158.97,1271.76
+1480,2025/13/40,Le Van C#,,Nội thất,Ghế sofa,3,75.77,227.31
+1481,13/03/2025,Luu F ,Bắc,Nội thất,Đèn ngủ,10,25.9,
+1482,2024-05-29,Bui H!,Nam,Nội thất,Ghế sofa,9,110.05,990.45
+1483,13-25-2025,Do E ,,Điện tử,Laptop Asus,9,78.09,1854.04
+1484,19/07/2024,Nguyen Van A@,Nam,Thời trang,,7,135.09,945.63
+1485,2024/24/10,Pham D ,,Thời trang,Quần jeans,10,missing,error
+1486,13-25-2025,Dang G123,Trung,Nội thất,Kệ tivi,10,112.75,1127.5
+1487,2024-09-20,Pham D,,Điện tử,Tai nghe Sony,6,136.52,72.0
+1011,13-25-2025,Luu F!,Nam,Thời trang,Quần jeans,1,164.99,
+1489,05-02-2025,Pham D@,,Nội thất,Ghế sofa,2,184.48,368.96
+1490,26/02/2025,Dang G!,Bắc,Nội thất,Đèn ngủ,6,109.89,659.34
+1066,2025/13/40,Tran Thi B#,Nam,Văn phòng phẩm,Sổ tay,6,25.25,151.5
+1492,05-01-2024,Luu F#,Trung,Văn phòng phẩm,Kẹp giấy,3,186.72,560.16
+1493,2025/19/03,Pham D!,Trung,Thực phẩm,Snack khoai tây,1,158.13,158.13
+1494,2024-06-09,Nguyen Van A@,Nam,Thời trang,Giày sneaker,4,180.29,721.16
+1495,05-31-2024,Le Van C#,Trung,Thực phẩm,Trà sữa chai,2,99.86,482.09
+1496,07-12-2024,Pham D123,,Thực phẩm,Gạo ST25,7,71.35,499.45
+1497,2025-04-20,Do E ,Trung,Thực phẩm,Gạo ST25,5,-10.5,-52.5
+1019,01/03/2025,Pham D123,,Thời trang,Túi xách,6,115.58,693.48
+1033,2025/13/40,Tran Thi B@,Nam,Thời trang,Quần jeans,10,159.87,1598.7
+1500,07-10-2024,Do E ,Bắc,Điện tử,Tai nghe Sony,10,16.35,163.5
+1501,13-25-2025,Bui H!,Trung,Điện tử,Điện thoại Oppo,1,160.18,160.18
+1502,03-27-2025,Bui H123,,Thực phẩm,Nước mắm Nam Ngư,6,155.77,934.62
+1075,13-25-2025,Le Van C#,Nam,Văn phòng phẩm,Kẹp giấy,5,107.14,535.7
+1504,24/04/2024,Luu F!,,Thời trang,Túi xách,8,195.87,4197.15
+1505,2024-05-06,Bui H!,,Văn phòng phẩm,Giấy A4,-5,184.31,-921.55
+1506,13-25-2025,Le Van C#,,Thời trang,Túi xách,1,151.56,151.56
+1507,2024/12/04,Pham D123,,Thực phẩm,Gạo ST25,1,26.0,
+1508,2025/13/40,Le Van C ,Nam,Thời trang,Quần jeans,19,184.2,3499.8
+1509,18/04/2024,Le Van C123,,Thực phẩm,Snack khoai tây,3,156.52,469.56
+1510,13-25-2025,Pham D ,,Điện tử,Tai nghe Sony,2,missing,
+1511,08/05/2024,Dang G@,,Thời trang,Túi xách,4,148.61,594.44
+1512,02-07-2025,Luu F@,Nam,Văn phòng phẩm,Bút bi Thiên Long,10,153.07,1530.7
+1513,2024-03-16,Dang G,,Thực phẩm,Gạo ST25,2,90.25,180.5
+1514,2025/13/40,Do E!,,Thực phẩm,Nước mắm Nam Ngư,7,169.35,1185.45
+1515,13-25-2025,Luu F ,,Điện tử,Laptop Asus,1,81.7,81.7
+1516,23/02/2024,Luu F!,,Điện tử,Tai nghe Sony,6,136.43,
+1517,2024/21/05,Le Van C ,,Điện tử,Laptop Asus,10,70.54,705.4
+1518,2025/13/40,Tran Thi B ,,Thực phẩm,Gạo ST25,4,196.37,785.48
+1519,2025-02-10,Dang G ,,Thời trang,Giày sneaker,4,148.27,4594.55
+1520,07-17-2024,Pham D!,,Thực phẩm,Trà sữa chai,7,172.85,1209.95
+1521,13-25-2025,Le Van C!,Trung,Thời trang,Quần jeans,6,66.96,401.76
+1522,28/06/2024,Le Van C@,Trung,Điện tử,None,6,-10.5,-63.0
+1523,2024-09-21,Do E,Bắc,Thực phẩm,Trà sữa chai,1,62.09,
+1524,13-25-2025,Pham D ,,Nội thất,Bàn gỗ,10,189.66,1896.6
+1525,2025/13/40,Tran Thi B@,Bắc,Điện tử,Tai nghe Sony,-5,123.48,
+1526,2025/08/01,Luu F!,,Nội thất,Kệ tivi,2,132.71,265.42
+1527,2024/27/02,Pham D123,Nam,Văn phòng phẩm,Kẹp giấy,2,38.18,76.36
+1528,2025/27/03,Pham D ,,Nội thất,Đèn ngủ,2,80.26,160.52
+1529,13-25-2025,Le Van C#,Trung,Điện tử,Điện thoại Oppo,2,223.45,446.9
+1530,13-25-2025,Dang G#,Nam,Thực phẩm,Snack khoai tây,18,missing,error
+1531,05-31-2024,Luu F!,Bắc,Thời trang,Áo sơ mi,2,199.12,error
+1532,07-03-2024,Dang G#,,Văn phòng phẩm,Sổ tay,3,137.28,411.84
+1533,2024-06-29,Tran Thi B123,Nam,Thời trang,Giày sneaker,10,23.54,
+1534,13-25-2025,Le Van C#,,Điện tử,Tai nghe Sony,3,35.6,106.8
+1535,2025/13/40,Do E!,Nam,Thời trang,Quần jeans,8,45.65,365.2
+1536,04-29-2024,Tran Thi B,,Thực phẩm,Trà sữa chai,10,140.07,1400.7
+1537,08-15-2024,Bui H123,Nam,Thực phẩm,Trà sữa chai,5,39.93,199.65
+1538,2025/21/01,Tran Thi B,Bắc,Văn phòng phẩm,Giấy A4,9,93.46,841.14
+1539,2025/09/04,Pham D!,Bắc,Thực phẩm,Snack khoai tây,6,123.1,738.6
+1540,25/12/2024,Pham D,,Văn phòng phẩm,Bút bi Thiên Long,10,166.72,1667.2
+1065,2024/28/09,Tran Thi B,,Điện tử,None,6,74.25,445.5
+1542,13-25-2025,Tran Thi B@,,Thời trang,Túi xách,10,125.12,3586.5
+1543,09-30-2024,Dang G#,Nam,Nội thất,Đèn ngủ,N/A,152.81,error
+1544,02-07-2025,Le Van C@,Bắc,Nội thất,Kệ tivi,5,27.87,139.35
+1545,2025/13/40,Nguyen Van A123,,Nội thất,Ghế sofa,1,63.28,63.28
+1546,17/11/2024,Dang G#,Bắc,Nội thất,Ghế sofa,4,192.66,770.64
+1006,2025/13/40,Bui H#,Trung,Điện tử,Tai nghe Sony,4,132.13,528.52
+1548,2025/13/40,Dang G,,Thời trang,Áo sơ mi,6,153.93,923.58
+1549,09/04/2025,Pham D@,,Văn phòng phẩm,Kẹp giấy,2,26.43,52.86
+1550,2025/13/40,Pham D@,Trung,Điện tử,Laptop Asus,6,62.23,
+1551,2024-03-15,Nguyen Van A!,,Nội thất,Bàn gỗ,9,165.01,1485.09
+1552,30/07/2024,Bui H#,,Nội thất,Bàn gỗ,9,196.77,
+1553,2025/13/40,Pham D ,,Thực phẩm,Gạo ST25,2,156.3,error
+1554,2025/13/40,Nguyen Van A!,Nam,Nội thất,Đèn ngủ,9,52.93,476.37
+1555,08-30-2024,Dang G,Trung,Điện tử,TV Samsung,8,193.29,1546.32
+1556,13-25-2025,Luu F!,,Văn phòng phẩm,Sổ tay,6,43.95,263.7
+1557,29/11/2024,Luu F ,,Điện tử,Laptop Asus,N/A,54.18,error
+1558,07/10/2024,Le Van C123,,Thời trang,Túi xách,N/A,175.05,error
+1090,2025/13/40,Do E#,Bắc,Điện tử,TV Samsung,2,63.79,127.58
+1560,2025/13/40,Dang G!,Nam,Điện tử,Điện thoại Oppo,5,190.92,
+1561,25/08/2024,Dang G123,Nam,Thời trang,Quần jeans,N/A,185.32,
+1562,2025/13/40,Pham D123,Nam,Thực phẩm,###,6,61.3,367.8
+1563,2025/13/40,Dang G!,Bắc,Văn phòng phẩm,Giấy A4,9,472.45,4252.05
+1564,13-25-2025,Bui H#,,Thời trang,Giày sneaker,9,37.8,340.2
+1565,2024/26/05,Do E#,Trung,Điện tử,TV Samsung,4,150.28,
+1097,2025/13/40,Pham D@,,Văn phòng phẩm,Kẹp giấy,9,60.93,
+1567,2024/24/06,Bui H,Nam,Thời trang,Áo sơ mi,6,146.74,880.44
+1568,2024-07-24,Do E123,,Nội thất,Kệ tivi,8,180.59,1444.72
+1569,01-14-2024,Do E!,Trung,Thực phẩm,Snack khoai tây,4,57.13,228.52
+1570,2025/13/40,Luu F123,,Văn phòng phẩm,Bút bi Thiên Long,8,36.33,
+1571,13-25-2025,Tran Thi B!,Trung,Nội thất,,6,185.86,1115.16
+1572,01-19-2025,Do E ,Bắc,Thời trang,Quần jeans,3,117.19,351.57
+1573,01-30-2024,Do E!,,Thời trang,Giày sneaker,3,54.7,error
+1574,13-25-2025,Bui H#,Bắc,Điện tử,Điện thoại Oppo,2,34.13,68.26
+1085,13-25-2025,Nguyen Van A#,Trung,Nội thất,Bàn gỗ,-5,125.24,-626.2
+1576,2025/13/40,Dang G!,Nam,Điện tử,,3,140.07,420.21
+1577,2025/13/40,Nguyen Van A@,,Điện tử,TV Samsung,2,-10.5,-21.0
+1578,2025/13/40,Nguyen Van A@,Nam,Thực phẩm,Trà sữa chai,10,113.59,1135.9
+1579,13-25-2025,Pham D,Nam,Thời trang,Quần jeans,2,94.06,188.12
+1580,13-25-2025,Pham D123,Nam,Thực phẩm,Trà sữa chai,2,290.16,
+1581,27/09/2024,Tran Thi B123,Trung,Thực phẩm,Nước mắm Nam Ngư,2,66.56,133.12
+1582,09/03/2025,Nguyen Van A,,Văn phòng phẩm,Giấy A4,4,138.66,554.64
+1583,13-25-2025,Le Van C123,Nam,Thời trang,??,6,98.41,590.46
+1584,13-25-2025,Tran Thi B#,Nam,Nội thất,Kệ tivi,N/A,98.11,error
+1585,2025-02-28,Do E#,Bắc,Thời trang,Áo sơ mi,N/A,156.16,
+1586,13-25-2025,Nguyen Van A,Trung,Văn phòng phẩm,Sổ tay,7,75.36,527.52
+1587,13-25-2025,Nguyen Van A@,,Văn phòng phẩm,Giấy A4,2,158.31,316.62
+1588,04-25-2025,Bui H ,Trung,Thực phẩm,None,2,23.32,46.64
+1589,13-25-2025,Pham D@,,Nội thất,Ghế sofa,2,40.72,1392.17
+1590,26/06/2024,Bui H ,Bắc,Thực phẩm,Gạo ST25,-5,120.64,-603.2
+1591,11-24-2024,Pham D!,Bắc,Thực phẩm,,6,59.84,359.04
+1592,25/03/2025,Bui H!,Nam,Văn phòng phẩm,Kẹp giấy,8,165.49,error
+1593,13-25-2025,Bui H!,Nam,Thời trang,Quần jeans,9,52.59,
+1594,2025/13/40,Nguyen Van A!,,Thực phẩm,Nước mắm Nam Ngư,2,147.93,295.86
+1595,13-25-2025,Luu F!,,Nội thất,Bàn gỗ,6,132.72,796.32
+1596,2025-04-07,Do E ,,Thực phẩm,Gạo ST25,3,115.93,347.79
+1597,2024-05-07,Le Van C,,Văn phòng phẩm,Sổ tay,5,180.79,903.95
+1598,14/09/2024,Le Van C#,Bắc,Thời trang,Túi xách,2,101.6,203.2
+1599,2025-02-23,Nguyen Van A ,Trung,Nội thất,None,5,149.69,748.45
+1600,24/03/2025,Le Van C ,,Thực phẩm,###,5,125.13,625.65
+1601,2025/13/40,Dang G123,,Thực phẩm,Trà sữa chai,10,-10.5,-105.0
+1602,2024-11-11,Tran Thi B#,,Nội thất,Đèn ngủ,10,124.89,1248.9
+1603,2024-05-31,Pham D,,Điện tử,TV Samsung,8,63.43,507.44
+1010,15/01/2025,Bui H!,Bắc,Văn phòng phẩm,Bút bi Thiên Long,5,158.9,794.5
+1605,05-13-2024,Luu F@,Nam,Văn phòng phẩm,Giấy A4,-5,166.81,-834.05
+1606,01-21-2024,Luu F!,Bắc,Văn phòng phẩm,None,1,178.56,178.56
+1607,2025/13/40,Bui H123,Bắc,Thực phẩm,Gạo ST25,2,192.99,385.98
+1608,30/09/2024,Le Van C#,,Điện tử,Điện thoại Oppo,-5,66.08,2526.97
+1609,13-25-2025,Tran Thi B#,Bắc,Văn phòng phẩm,Sổ tay,8,86.05,688.4
+1610,13-25-2025,Tran Thi B#,Nam,Thời trang,Giày sneaker,4,59.78,239.12
+1611,07-30-2024,Dang G!,Bắc,Thực phẩm,Snack khoai tây,4,40.72,162.88
+1612,11-09-2024,Tran Thi B!,,Thực phẩm,Nước mắm Nam Ngư,5,180.95,904.75
+1613,2025-02-27,Luu F ,,Thực phẩm,Nước mắm Nam Ngư,2,140.71,281.42
+1614,2024/13/07,Luu F@,Trung,Thời trang,Giày sneaker,3,152.55,3492.89
+1615,2024/30/01,Nguyen Van A#,Nam,Thời trang,Áo sơ mi,7,192.85,1349.95
+1616,13-25-2025,Nguyen Van A,Bắc,Văn phòng phẩm,,10,147.95,1479.5
+1617,06-02-2024,Nguyen Van A@,,Thực phẩm,Trà sữa chai,8,112.84,902.72
+1618,2024-07-19,Pham D ,Nam,Điện tử,Điện thoại Oppo,N/A,98.31,
+1061,2025/13/40,Dang G ,Nam,Thực phẩm,Nước mắm Nam Ngư,6,149.25,895.5
+1620,2024/25/09,Bui H!,Nam,Thực phẩm,Snack khoai tây,7,147.87,1035.09
+1621,2024/15/10,Do E123,Bắc,Nội thất,Bàn gỗ,2,34.63,69.26
+1622,02/01/2025,Nguyen Van A@,Trung,Nội thất,Ghế sofa,5,133.5,667.5
+1623,13-25-2025,Nguyen Van A,Nam,Văn phòng phẩm,Sổ tay,8,166.61,1332.88
+1624,2025/13/40,Do E#,Nam,Thực phẩm,Gạo ST25,9,47.74,429.66
+1625,2025/13/40,Bui H123,Trung,Thực phẩm,Snack khoai tây,4,50.5,202.0
+1626,2024/05/04,Le Van C@,,Văn phòng phẩm,,10,162.28,1622.8
+1051,18/12/2024,Tran Thi B#,Bắc,Văn phòng phẩm,Kẹp giấy,-5,125.4,-627.0
+1628,2024-10-28,Pham D ,Nam,Thực phẩm,Nước mắm Nam Ngư,4,41.53,
+1629,2024-11-05,Pham D!,,Điện tử,Tai nghe Sony,1,missing,error
+1630,04-09-2024,Nguyen Van A!,,Thời trang,Quần jeans,2,-10.5,
+1631,2025/13/40,Le Van C ,Nam,Điện tử,TV Samsung,-5,missing,error
+1632,2024/23/11,Le Van C!,Bắc,Văn phòng phẩm,Sổ tay,5,55.81,279.05
+1633,2025/13/40,Pham D,Bắc,Điện tử,TV Samsung,5,61.85,309.25
+1634,2024/19/02,Dang G#,,Văn phòng phẩm,,3,187.74,563.22
+1635,13-25-2025,Luu F,Bắc,Nội thất,Ghế sofa,4,131.63,526.52
+1071,2024/21/10,Bui H!,,Điện tử,Tai nghe Sony,8,151.95,
+1637,2024-01-10,Tran Thi B,Trung,Thời trang,Giày sneaker,4,89.52,error
+1638,13-25-2025,Do E#,Bắc,Điện tử,TV Samsung,2,72.38,144.76
+1639,2024/27/11,Tran Thi B,Bắc,Thực phẩm,Snack khoai tây,N/A,172.73,error
+1640,2024-01-31,Dang G#,Bắc,Điện tử,Điện thoại Oppo,9,41.63,374.67
+1641,2024-02-20,Nguyen Van A#,Nam,Thực phẩm,Snack khoai tây,8,197.61,1580.88
+1642,05-03-2024,Nguyen Van A@,Trung,Thực phẩm,,6,286.73,1720.38
+1643,2025/29/03,Pham D@,,Thời trang,Quần jeans,8,98.77,790.16
+1644,2024-11-05,Le Van C!,Bắc,Nội thất,Bàn gỗ,3,146.97,440.91
+1645,17/04/2025,Nguyen Van A@,Nam,Thời trang,Áo sơ mi,7,193.82,1356.74
+1646,2025/13/40,Tran Thi B,,Thực phẩm,Trà sữa chai,7,-10.5,-73.5
+1647,2025/19/01,Tran Thi B,,Nội thất,Bàn gỗ,5,193.67,
+1648,2024/05/11,Pham D ,Trung,Nội thất,###,6,134.09,804.54
+1649,2024-12-24,Luu F!,Nam,Thực phẩm,Snack khoai tây,3,183.74,551.22
+1650,2024/07/03,Le Van C,Nam,Văn phòng phẩm,Sổ tay,2,91.22,182.44
+1651,2025/13/40,Do E@,,Nội thất,Đèn ngủ,2,92.84,185.68
+1070,2024-07-31,Tran Thi B#,,Nội thất,Kệ tivi,4,114.07,456.28
+1653,2024/06/03,Luu F ,Nam,Điện tử,###,2,158.15,
+1654,2025-05-05,Dang G!,,Thực phẩm,Nước mắm Nam Ngư,6,192.5,1155.0
+1655,2025-03-10,Tran Thi B!,Trung,Thực phẩm,??,1,87.88,87.88
+1656,2024-01-21,Pham D ,Nam,Thời trang,??,1,195.39,195.39
+1657,2025/02/02,Bui H!,Bắc,Nội thất,Đèn ngủ,7,182.55,
+1658,22/09/2024,Le Van C@,Trung,Thời trang,Quần jeans,4,82.97,331.88
+1659,16/11/2024,Do E,,Điện tử,TV Samsung,7,28.9,202.3
+1660,2024/20/09,Do E!,Trung,Văn phòng phẩm,Kẹp giấy,5,35.25,176.25
+1661,2025/30/03,Luu F@,Trung,Nội thất,Đèn ngủ,9,-10.5,
+1662,13-25-2025,Nguyen Van A!,Trung,Nội thất,None,10,195.61,1956.1
+1663,2025/09/02,Nguyen Van A#,Trung,Thực phẩm,None,7,149.24,1044.68
+1664,2024-05-06,Dang G#,Nam,Thời trang,Giày sneaker,9,86.34,777.06
+1665,08/02/2025,Nguyen Van A123,Nam,Nội thất,Ghế sofa,7,174.46,1221.22
+1666,03/12/2024,Bui H!,Nam,Thời trang,Quần jeans,10,78.35,783.5
+1027,2024/24/05,Nguyen Van A ,Trung,Nội thất,Kệ tivi,1,160.64,160.64
+1668,2024-07-20,Luu F#,,Thời trang,Giày sneaker,-5,61.76,-308.8
+1669,2024-09-15,Pham D,Nam,Điện tử,Điện thoại Oppo,6,132.9,797.4
+1670,2025/13/40,Bui H123,Nam,Nội thất,Bàn gỗ,8,107.0,856.0
+1671,14/03/2024,Luu F@,,Điện tử,Tai nghe Sony,3,126.79,error
+1672,13-25-2025,Do E#,Bắc,Thời trang,Quần jeans,1,135.74,135.74
+1673,02-01-2025,Do E!,Bắc,Thực phẩm,Trà sữa chai,1,61.43,61.43
+1674,2024-03-06,Bui H!,Bắc,Thực phẩm,###,8,126.55,1012.4
+1069,2025/16/04,Nguyen Van A@,,Văn phòng phẩm,Bút bi Thiên Long,N/A,66.82,error
+1676,2025/13/40,Dang G!,,Nội thất,Bàn gỗ,3,159.79,479.37
+1023,04/05/2024,Tran Thi B!,Trung,Văn phòng phẩm,Kẹp giấy,5,187.98,939.9
+1678,13-25-2025,Luu F#,Trung,Văn phòng phẩm,Sổ tay,8,74.22,593.76
+1679,13-25-2025,Tran Thi B ,Bắc,Thực phẩm,Gạo ST25,7,76.71,
+1680,2024-02-18,Luu F123,Trung,Văn phòng phẩm,,6,182.67,1096.02
+1017,08/06/2024,Tran Thi B@,Trung,Điện tử,??,1,39.83,39.83
+1100,02-03-2024,Bui H@,Bắc,Nội thất,Ghế sofa,8,108.37,866.96
+1683,01-16-2025,Tran Thi B!,Bắc,Thời trang,Quần jeans,3,197.28,591.84
+1684,21/07/2024,Dang G#,,Văn phòng phẩm,Bút bi Thiên Long,9,-10.5,1748.77
+1685,22/06/2024,Pham D!,,Nội thất,Ghế sofa,6,175.93,1055.58
+1686,2025/13/40,Luu F#,Nam,Thời trang,Túi xách,16,34.32,549.12
+1687,06-08-2024,Do E!,,Thời trang,Áo sơ mi,6,-10.5,
+1688,13-25-2025,Pham D@,,Thực phẩm,Gạo ST25,2,93.15,186.3
+1689,21/07/2024,Luu F!,Bắc,Điện tử,Điện thoại Oppo,3,140.81,422.43
+1690,2024/05/11,Bui H@,Trung,Văn phòng phẩm,Sổ tay,2,58.73,117.46
+1003,06-17-2024,Le Van C!,Nam,Điện tử,Điện thoại Oppo,5,109.97,549.85
+1692,03-12-2025,Le Van C123,Bắc,Văn phòng phẩm,Kẹp giấy,10,78.05,
+1693,2025/13/40,Pham D#,Bắc,Văn phòng phẩm,Giấy A4,2,-10.5,-21.0
+1026,2024-04-25,Bui H ,,Văn phòng phẩm,Sổ tay,4,101.43,1858.4
+1695,13-25-2025,Dang G,,Thời trang,Túi xách,4,95.92,error
+1696,04-17-2025,Luu F@,Trung,Thời trang,Giày sneaker,9,141.79,1276.11
+1697,04-19-2025,Luu F!,Nam,Thời trang,Áo sơ mi,8,187.69,1501.52
+1698,02-09-2025,Tran Thi B@,Nam,Thực phẩm,Gạo ST25,-5,124.51,-622.55
+1699,03-23-2025,Tran Thi B ,,Thực phẩm,Gạo ST25,7,-10.5,-73.5
+1700,13-25-2025,Bui H@,Nam,Thực phẩm,Snack khoai tây,4,99.05,396.2
+1701,2024-12-29,Luu F!,Nam,Điện tử,Tai nghe Sony,4,176.9,678.29
+1073,26/03/2025,Pham D!,,Văn phòng phẩm,Bút bi Thiên Long,4,-10.5,-42.0
+1703,05-01-2024,Do E ,Nam,Văn phòng phẩm,Kẹp giấy,4,24.36,97.44
+1704,2024-08-15,Luu F ,,Thời trang,###,6,199.36,1196.16
+1705,13-25-2025,Do E#,Nam,Điện tử,Tai nghe Sony,7,52.01,364.07
+1706,2024-08-08,Tran Thi B!,Bắc,Điện tử,Laptop Asus,10,98.51,985.1
+1707,2025/13/40,Le Van C123,Nam,Thời trang,Quần jeans,12,32.38,388.56
+1708,2025/01/01,Luu F#,Trung,Văn phòng phẩm,Bút bi Thiên Long,4,125.13,500.52
+1709,2025/18/03,Bui H ,Trung,Nội thất,Ghế sofa,3,41.42,124.26
+1710,2025/13/40,Le Van C123,,Nội thất,Ghế sofa,4,152.55,610.2
+1711,02-08-2025,Do E,Trung,Văn phòng phẩm,Giấy A4,5,38.83,194.15
+1712,2024/14/01,Luu F#,,Thời trang,Quần jeans,7,82.44,577.08
+1713,13-25-2025,Dang G!,Trung,Nội thất,Bàn gỗ,3,59.29,177.87
+1714,08-09-2024,Bui H,,Văn phòng phẩm,,6,100.68,604.08
+1715,03/03/2024,Luu F ,Trung,Thời trang,Giày sneaker,1,139.14,139.14
+1716,07/09/2024,Bui H,,Điện tử,Laptop Asus,4,72.47,289.88
+1717,2024-02-23,Nguyen Van A ,Nam,Văn phòng phẩm,Kẹp giấy,N/A,143.16,error
+1718,2025/13/40,Le Van C,Bắc,Thời trang,Túi xách,3,125.81,377.43
+1719,08/01/2024,Bui H123,Trung,Nội thất,Đèn ngủ,9,140.19,1261.71
+1720,13-25-2025,Do E,,Thời trang,Giày sneaker,8,73.56,
+1721,05-07-2024,Bui H#,Bắc,Thực phẩm,Trà sữa chai,10,156.33,error
+1722,13-25-2025,Bui H@,,Điện tử,Tai nghe Sony,2,30.49,error
+1040,13-25-2025,Tran Thi B,Trung,Thời trang,Quần jeans,9,171.13,1540.17
+1724,13-25-2025,Luu F@,Bắc,Thời trang,Quần jeans,6,155.72,934.32
+1725,2025/13/40,Luu F ,Trung,Điện tử,Laptop Asus,1,185.21,185.21
+1080,2024/14/06,Do E@,Trung,Văn phòng phẩm,Sổ tay,1,95.17,95.17
+1727,13-25-2025,Bui H ,,Thời trang,,7,138.6,970.2
+1728,2025/17/04,Do E ,,Văn phòng phẩm,Bút bi Thiên Long,3,136.32,408.96
+1065,2025/12/04,Le Van C,Bắc,Điện tử,TV Samsung,8,missing,error
+1730,18/06/2024,Pham D@,Nam,Văn phòng phẩm,Sổ tay,8,45.34,362.72
+1731,07-24-2024,Pham D#,,Thực phẩm,Snack khoai tây,7,61.98,433.86
+1732,11/03/2025,Luu F123,Bắc,Thời trang,Quần jeans,8,163.37,1306.96
+1733,2024-06-02,Dang G!,,Thực phẩm,Snack khoai tây,3,189.43,
+1734,09/05/2024,Do E ,,Điện tử,Tai nghe Sony,9,121.74,1095.66
+1735,2025/13/40,Dang G123,,Nội thất,Bàn gỗ,7,120.04,
+1736,05-16-2024,Tran Thi B!,,Điện tử,TV Samsung,6,116.08,
+1737,2025/13/40,Pham D@,,Nội thất,Ghế sofa,N/A,29.32,error
+1738,2024/19/11,Pham D!,,Điện tử,Tai nghe Sony,1,83.97,83.97
+1739,2024-01-05,Luu F!,Bắc,Văn phòng phẩm,,10,174.8,1748.0
+1740,2025/13/40,Nguyen Van A ,Bắc,Nội thất,Bàn gỗ,7,31.29,219.03
+1741,2025/13/40,Tran Thi B123,,Nội thất,Bàn gỗ,7,107.5,752.5
+1022,2024-05-06,Bui H123,Nam,Thời trang,Túi xách,4,108.91,435.64
+1019,2024-06-18,Tran Thi B,Trung,Thời trang,Túi xách,7,195.78,1370.46
+1091,2025-05-06,Tran Thi B,,Điện tử,Điện thoại Oppo,7,192.99,1350.93
+1745,13-25-2025,Tran Thi B ,,Nội thất,Kệ tivi,4,26.27,105.08
+1746,06-05-2024,Bui H123,,Điện tử,Điện thoại Oppo,3,60.98,182.94
+1747,2024/16/07,Do E ,,Thực phẩm,Nước mắm Nam Ngư,1,75.45,75.45
+1748,2024/17/07,Le Van C ,Bắc,Văn phòng phẩm,Giấy A4,7,183.63,1285.41
+1749,04-27-2024,Luu F123,Bắc,Văn phòng phẩm,??,8,105.73,845.84
+1750,13-25-2025,Luu F#,Bắc,Thực phẩm,###,9,128.47,error
+1751,11/10/2024,Nguyen Van A ,,Văn phòng phẩm,Kẹp giấy,17,67.13,1141.21
+1752,2024/30/07,Luu F#,Nam,Văn phòng phẩm,Sổ tay,3,64.89,194.67
+1753,19/03/2025,Luu F123,,Nội thất,Bàn gỗ,6,-10.5,-63.0
+1754,2025/13/40,Pham D@,Nam,Thực phẩm,Snack khoai tây,9,66.59,599.31
+1755,2025/13/40,Le Van C#,,Nội thất,Đèn ngủ,10,181.83,1818.3
+1756,13-25-2025,Luu F@,,Nội thất,Kệ tivi,6,157.98,
+1757,2024/04/03,Nguyen Van A@,Trung,Thời trang,Áo sơ mi,10,119.62,1196.2
+1758,2025/13/40,Dang G@,Nam,Thực phẩm,Trà sữa chai,10,-10.5,-105.0
+1759,2025/13/40,Le Van C,Bắc,Điện tử,Laptop Asus,5,196.83,984.15
+1760,13-25-2025,Tran Thi B ,Nam,Văn phòng phẩm,Giấy A4,1,97.04,3640.15
+1761,30/01/2024,Bui H ,Trung,Văn phòng phẩm,Giấy A4,10,122.95,1229.5
+1762,07-21-2024,Dang G123,Bắc,Văn phòng phẩm,Kẹp giấy,7,-10.5,error
+1763,13-25-2025,Nguyen Van A#,Bắc,Thời trang,Túi xách,18,150.17,2703.06
+1043,2025/13/40,Nguyen Van A@,,Văn phòng phẩm,Bút bi Thiên Long,1,40.93,error
+1765,2025/13/40,Pham D!,,Thực phẩm,Trà sữa chai,2,192.65,385.3
+1766,2025/13/40,Pham D@,Bắc,Nội thất,Ghế sofa,4,197.31,789.24
+1100,2025/13/40,Bui H ,Trung,Thời trang,Quần jeans,6,95.73,
+1768,10/09/2024,Nguyen Van A123,Bắc,Thời trang,Quần jeans,10,147.62,1476.2
+1769,01-27-2024,Do E#,,Nội thất,Đèn ngủ,5,20.89,104.45
+1770,06-15-2024,Pham D,Trung,Thực phẩm,Trà sữa chai,6,126.57,759.42
+1771,07-25-2024,Tran Thi B,Bắc,Văn phòng phẩm,Bút bi Thiên Long,10,59.75,597.5
+1772,2024-11-26,Tran Thi B ,,Thời trang,Áo sơ mi,4,112.03,448.12
+1773,2025/13/40,Dang G,,Thực phẩm,None,6,186.36,1118.16
+1774,24/10/2024,Do E!,Nam,Điện tử,Laptop Asus,9,147.23,1325.07
+1775,2024-02-18,Pham D!,Nam,Điện tử,Tai nghe Sony,3,28.41,85.23
+1776,12-28-2024,Luu F ,Bắc,Nội thất,Ghế sofa,4,69.97,279.88
+1080,2024-12-29,Le Van C#,Nam,Thời trang,Áo sơ mi,6,57.59,345.54
+1778,2025/03/01,Nguyen Van A ,,Nội thất,Đèn ngủ,9,135.92,1223.28
+1779,2024-09-11,Tran Thi B!,Bắc,Thực phẩm,Trà sữa chai,7,95.02,665.14
+1780,2024-09-24,Bui H#,,Nội thất,Bàn gỗ,4,32.62,130.48
+1781,2024-07-18,Bui H@,,Thực phẩm,Gạo ST25,4,165.15,660.6
+1782,04-28-2025,Dang G@,Nam,Điện tử,Điện thoại Oppo,4,177.04,708.16
+1783,09-05-2024,Tran Thi B,,Nội thất,None,7,56.44,395.08
+1060,15/04/2024,Tran Thi B,,Thời trang,Quần jeans,10,-10.5,-105.0
+1785,08/04/2025,Luu F#,Trung,Thực phẩm,Snack khoai tây,5,193.15,2046.72
+1786,2024/11/04,Dang G,Trung,Văn phòng phẩm,??,5,49.24,246.2
+1787,2024/17/06,Luu F ,Nam,Nội thất,Kệ tivi,7,68.45,479.15
+1788,28/09/2024,Le Van C ,,Thực phẩm,Trà sữa chai,10,115.94,1159.4
+1789,2024-01-29,Do E#,Nam,Điện tử,??,N/A,134.73,error
+1790,2025/13/40,Pham D#,,Văn phòng phẩm,Sổ tay,5,188.63,943.15
+1791,13-25-2025,Luu F!,,Thời trang,Giày sneaker,1,116.77,116.77
+1792,24/05/2024,Luu F!,,Điện tử,Điện thoại Oppo,N/A,missing,error
+1793,2025/19/01,Pham D ,Nam,Điện tử,TV Samsung,4,75.81,2455.63
+1794,2025-03-17,Do E ,Trung,Điện tử,Laptop Asus,7,159.72,1118.04
+1795,13-25-2025,Le Van C123,,Nội thất,Ghế sofa,3,126.79,380.37
+1796,2024-10-21,Pham D123,Nam,Văn phòng phẩm,Kẹp giấy,N/A,48.79,
+1797,13-25-2025,Pham D!,Bắc,Văn phòng phẩm,###,2,141.51,283.02
+1798,07/03/2024,Pham D123,,Thực phẩm,Trà sữa chai,8,179.94,1439.52
+1799,08/05/2024,Nguyen Van A#,,Thời trang,Túi xách,N/A,182.29,error
+1800,14/02/2024,Do E123,Nam,Thời trang,Áo sơ mi,9,157.94,1421.46
+1801,2025/19/03,Tran Thi B,Bắc,Thời trang,Giày sneaker,1,69.37,69.37
+1802,07/04/2024,Nguyen Van A123,,Điện tử,TV Samsung,7,119.65,837.55
+1803,13-25-2025,Luu F ,,Điện tử,Laptop Asus,8,143.88,1151.04
+1804,2025/13/40,Nguyen Van A ,,Văn phòng phẩm,Giấy A4,4,163.88,655.52
+1805,2024/29/01,Le Van C ,Trung,Nội thất,Đèn ngủ,8,103.77,830.16
+1806,2025/13/40,Bui H@,,Thời trang,Áo sơ mi,8,185.31,1482.48
+1807,2024/31/10,Le Van C!,,Thời trang,Giày sneaker,9,279.3,2513.7
+1808,09-28-2024,Pham D ,Nam,Nội thất,Ghế sofa,15,186.35,2795.25
+1013,13-25-2025,Do E#,Trung,Thời trang,Túi xách,2,43.86,
+1810,2025/13/40,Tran Thi B ,,Thực phẩm,Snack khoai tây,8,180.15,1441.2
+1811,2025-04-25,Dang G123,Nam,Thời trang,Quần jeans,6,163.26,979.56
+1812,13-25-2025,Do E!,Bắc,Điện tử,###,9,145.58,717.94
+1813,2024/18/05,Dang G123,,Thực phẩm,Trà sữa chai,1,78.28,78.28
+1814,13-25-2025,Dang G ,,Thời trang,Áo sơ mi,9,198.21,1783.89
+1815,13-25-2025,Le Van C,,Thực phẩm,Snack khoai tây,9,35.69,321.21
+1816,2024-10-12,Nguyen Van A ,,Điện tử,Điện thoại Oppo,5,154.07,error
+1817,2025/13/40,Pham D123,Nam,Thực phẩm,Nước mắm Nam Ngư,6,107.26,error
+1818,2025/02/03,Tran Thi B,Nam,Nội thất,Bàn gỗ,3,165.57,496.71
+1819,01-20-2024,Dang G123,,Thực phẩm,Snack khoai tây,-5,77.59,error
+1820,2025/13/40,Luu F!,,Thực phẩm,Snack khoai tây,10,73.69,736.9
+1821,26/06/2024,Nguyen Van A!,Nam,Văn phòng phẩm,Kẹp giấy,7,-10.5,-73.5
+1822,2024-04-13,Dang G@,,Thực phẩm,Trà sữa chai,7,60.73,425.11
+1823,2024/06/12,Tran Thi B@,Trung,Thời trang,Áo sơ mi,3,407.97,1223.91
+1824,06/04/2025,Luu F123,Nam,Điện tử,Laptop Asus,N/A,66.62,error
+1825,03-11-2024,Bui H123,,Thực phẩm,Snack khoai tây,7,192.68,1348.76
+1826,01/03/2024,Pham D123,Nam,Nội thất,Đèn ngủ,1,missing,error
+1827,2024/08/08,Luu F ,Bắc,Nội thất,Bàn gỗ,3,147.16,441.48
+1828,2025/13/40,Pham D123,,Điện tử,Điện thoại Oppo,5,42.31,211.55
+1829,2025/13/40,Nguyen Van A#,,Điện tử,Điện thoại Oppo,6,67.02,402.12
+1091,2024-12-05,Luu F@,,Điện tử,Điện thoại Oppo,8,62.36,498.88
+1831,2025/13/01,Pham D@,Bắc,Nội thất,###,3,185.85,
+1832,2024/06/12,Dang G,,Nội thất,Kệ tivi,1,144.96,144.96
+1833,2025/13/40,Tran Thi B,Trung,Văn phòng phẩm,Sổ tay,3,161.8,485.4
+1834,2025-05-09,Nguyen Van A123,Bắc,Nội thất,Kệ tivi,2,177.72,355.44
+1835,05-20-2024,Pham D123,Bắc,Điện tử,Tai nghe Sony,7,24.38,170.66
+1836,24/07/2024,Bui H,Nam,Văn phòng phẩm,Kẹp giấy,4,78.88,315.52
+1837,06-09-2024,Luu F ,Nam,Nội thất,Ghế sofa,2,79.29,158.58
+1838,2025/23/02,Bui H#,Bắc,Thực phẩm,Snack khoai tây,1,-10.5,-10.5
+1839,2024/03/02,Bui H ,,Điện tử,Laptop Asus,7,77.94,545.58
+1840,03-25-2024,Dang G123,,Điện tử,TV Samsung,2,129.62,259.24
+1841,2024-04-06,Do E ,Bắc,Thực phẩm,Nước mắm Nam Ngư,4,-10.5,-42.0
+1842,13-25-2025,Le Van C ,Nam,Nội thất,Kệ tivi,6,96.85,4147.24
+1843,2024-11-08,Do E,Trung,Thực phẩm,??,4,58.75,235.0
+1844,2025-04-01,Pham D!,Nam,Nội thất,Đèn ngủ,N/A,-10.5,error
+1845,2024-08-28,Luu F,,Văn phòng phẩm,Bút bi Thiên Long,2,26.77,53.54
+1846,2024-05-05,Dang G123,Trung,Nội thất,Bàn gỗ,3,184.68,
+1847,04-23-2025,Dang G@,Nam,Văn phòng phẩm,Giấy A4,-5,179.06,-895.3
+1848,2025/13/40,Do E#,,Thực phẩm,Trà sữa chai,-5,35.14,-175.7
+1849,2024-03-06,Bui H123,,Điện tử,??,-5,109.45,2239.67
+1850,2025/13/40,Le Van C!,Nam,Điện tử,Điện thoại Oppo,9,89.55,805.95
+1851,2024-09-29,Luu F!,,Thời trang,###,7,136.32,954.24
+1852,13/11/2024,Tran Thi B ,,Văn phòng phẩm,Kẹp giấy,9,28.78,259.02
+1853,2024/21/07,Do E,Trung,Thời trang,Túi xách,3,151.09,453.27
+1854,2024-12-29,Tran Thi B#,Nam,Nội thất,Ghế sofa,5,77.88,389.4
+1855,2025/08/04,Do E123,,Nội thất,Kệ tivi,4,97.01,388.04
+1856,13-25-2025,Luu F ,Nam,Văn phòng phẩm,Kẹp giấy,8,30.45,243.6
+1857,2024/07/04,Luu F#,,Nội thất,Ghế sofa,5,119.07,595.35
+1858,2024/06/06,Pham D!,,Nội thất,Ghế sofa,9,190.47,1714.23
+1859,2025/13/40,Tran Thi B#,,Văn phòng phẩm,Sổ tay,1,100.36,
+1046,2025/13/40,Dang G,Bắc,Thực phẩm,Trà sữa chai,2,93.4,186.8
+1861,2024-01-25,Le Van C ,Nam,Thời trang,Túi xách,7,101.6,711.2
+1862,09/01/2024,Do E,Trung,Văn phòng phẩm,Bút bi Thiên Long,1,149.93,error
+1078,12/03/2024,Le Van C!,Trung,Nội thất,###,4,132.66,530.64
+1864,2025-03-28,Luu F ,Trung,Nội thất,Bàn gỗ,3,145.33,435.99
+1031,28/01/2024,Do E ,Trung,Điện tử,Điện thoại Oppo,1,163.21,163.21
+1866,06-08-2024,Le Van C123,,Thực phẩm,Gạo ST25,11,34.41,378.51
+1867,03/08/2024,Luu F!,Nam,Thời trang,Giày sneaker,6,100.36,602.16
+1868,2025/13/40,Do E ,Nam,Văn phòng phẩm,Bút bi Thiên Long,4,117.15,468.6
+1869,2024-08-06,Bui H,,Điện tử,Tai nghe Sony,4,missing,error
+1870,02-29-2024,Nguyen Van A#,,Nội thất,Đèn ngủ,5,83.81,error
+1027,06-22-2024,Dang G123,Nam,Thời trang,Giày sneaker,8,94.92,759.36
+1872,2025/13/40,Luu F#,,Văn phòng phẩm,Sổ tay,1,283.03,283.03
+1873,2024/07/03,Nguyen Van A#,,Thời trang,Túi xách,8,92.58,740.64
+1874,2025/13/40,Do E123,,Thời trang,Quần jeans,9,194.13,1753.78
+1875,13-25-2025,Pham D123,,Điện tử,Laptop Asus,1,126.5,126.5
+1876,2024/10/08,Nguyen Van A,Trung,Nội thất,Đèn ngủ,8,-10.5,-84.0
+1877,13-25-2025,Tran Thi B,Nam,Văn phòng phẩm,Giấy A4,10,22.96,229.6
+1878,07-19-2024,Bui H ,Nam,Thời trang,Túi xách,2,155.3,error
+1879,12-20-2024,Nguyen Van A#,,Nội thất,Bàn gỗ,4,170.37,681.48
+1880,2025/13/40,Bui H,Trung,Thời trang,Túi xách,12,84.93,1019.16
+1881,2025/13/40,Tran Thi B@,,Văn phòng phẩm,Sổ tay,8,181.31,1450.48
+1882,10-31-2024,Do E@,,Nội thất,Bàn gỗ,N/A,83.42,4396.16
+1883,18/02/2024,Dang G#,,Thời trang,Áo sơ mi,4,69.47,277.88
+1884,05-05-2025,Tran Thi B#,,Văn phòng phẩm,Kẹp giấy,7,176.03,error
+1044,2024-11-11,Nguyen Van A@,Nam,Điện tử,Laptop Asus,10,56.58,565.8
+1056,07-25-2024,Nguyen Van A#,Nam,Văn phòng phẩm,Bút bi Thiên Long,9,missing,2046.45
+1887,2025/13/40,Pham D,,Nội thất,Kệ tivi,-5,138.5,error
+1888,2024/09/08,Tran Thi B,,Điện tử,Điện thoại Oppo,4,88.89,
+1889,11/04/2024,Dang G!,,Văn phòng phẩm,Kẹp giấy,2,149.73,299.46
+1890,2024-06-26,Tran Thi B#,,Thời trang,Quần jeans,8,191.32,1530.56
+1891,01-10-2024,Dang G@,Bắc,Điện tử,TV Samsung,9,51.38,462.42
+1892,02-28-2025,Tran Thi B123,,Thực phẩm,Snack khoai tây,5,168.13,840.65
+1893,2024/02/01,Do E!,,Thực phẩm,Nước mắm Nam Ngư,5,-10.5,-52.5
+1894,2025/13/40,Bui H123,Bắc,Thời trang,Áo sơ mi,10,114.42,1144.2
+1895,06/02/2024,Nguyen Van A#,Trung,Văn phòng phẩm,Bút bi Thiên Long,-5,93.65,-468.25
+1896,2024/26/07,Nguyen Van A#,Bắc,Thời trang,Giày sneaker,6,61.51,369.06
+1897,2025/13/40,Pham D#,Nam,Nội thất,Bàn gỗ,2,191.26,382.52
+1898,10/01/2025,Dang G!,Bắc,Nội thất,Bàn gỗ,-5,111.79,-558.95
+1899,2024/07/02,Tran Thi B!,,Điện tử,??,6,35.28,211.68
+1007,05-01-2025,Dang G ,Bắc,Thực phẩm,Trà sữa chai,3,52.33,error
+1901,05-04-2024,Tran Thi B@,Bắc,Nội thất,Bàn gỗ,2,35.96,71.92
+1070,2025-02-18,Le Van C@,Trung,Văn phòng phẩm,None,5,168.49,842.45
+1903,2024-08-05,Bui H#,,Thời trang,Áo sơ mi,5,66.77,
+1904,02-21-2025,Tran Thi B123,,Thời trang,Giày sneaker,10,148.51,1485.1
+1905,13-25-2025,Luu F!,Bắc,Văn phòng phẩm,,2,22.54,45.08
+1906,13-25-2025,Bui H@,Bắc,Nội thất,Đèn ngủ,6,173.73,1042.38
+1907,2025-03-02,Bui H,Trung,Văn phòng phẩm,Sổ tay,7,125.02,875.14
+1908,25/05/2024,Bui H#,,Văn phòng phẩm,Giấy A4,N/A,135.56,error
+1909,2024-12-08,Pham D123,,Nội thất,Ghế sofa,16,100.93,1614.88
+1910,2024/11/02,Pham D!,,Điện tử,Điện thoại Oppo,9,147.22,1324.98
+1911,2024-09-04,Pham D,Nam,Văn phòng phẩm,Bút bi Thiên Long,6,126.43,758.58
+1912,13-25-2025,Luu F!,Nam,Văn phòng phẩm,Sổ tay,N/A,168.23,2826.54
+1913,07-07-2024,Bui H,Trung,Thực phẩm,Trà sữa chai,3,195.59,error
+1914,01-21-2024,Le Van C123,Nam,Thời trang,Áo sơ mi,10,158.08,1580.8
+1915,2025/13/40,Tran Thi B#,,Văn phòng phẩm,Sổ tay,8,84.16,673.28
+1916,01-15-2024,Dang G@,Bắc,Điện tử,TV Samsung,4,108.67,434.68
+1917,13-25-2025,Tran Thi B,Bắc,Thực phẩm,Trà sữa chai,5,missing,error
+1087,2025/13/40,Do E!,,Thực phẩm,Trà sữa chai,9,missing,384.35
+1919,2025/13/40,Pham D@,Trung,Điện tử,??,5,125.31,626.55
+1920,04-22-2024,Nguyen Van A!,,Thời trang,Giày sneaker,N/A,102.48,error
+1921,13-25-2025,Bui H!,Trung,Thời trang,Giày sneaker,8,131.1,1048.8
+1052,07-20-2024,Tran Thi B@,,Văn phòng phẩm,??,3,104.18,312.54
+1923,2024-02-06,Bui H123,,Điện tử,??,9,20.4,183.6
+1924,13-25-2025,Bui H,Bắc,Văn phòng phẩm,Sổ tay,4,197.42,789.68
+1925,2024-03-28,Pham D ,Trung,Điện tử,Laptop Asus,3,-10.5,-31.5
+1926,2025/13/40,Luu F ,Bắc,Điện tử,Laptop Asus,9,82.1,738.9
+1927,2024/16/11,Le Van C@,Nam,Thực phẩm,Trà sữa chai,1,68.29,68.29
+1928,2025/13/40,Dang G ,,Thời trang,Túi xách,1,64.16,64.16
+1929,07-22-2024,Do E,,Thời trang,Túi xách,7,73.32,513.24
+1930,2024-05-31,Nguyen Van A,,Văn phòng phẩm,Bút bi Thiên Long,6,-10.5,-63.0
+1058,02/02/2024,Le Van C@,Bắc,Thực phẩm,Nước mắm Nam Ngư,3,181.42,
+1932,02-01-2025,Le Van C@,Bắc,Nội thất,Bàn gỗ,3,106.52,319.56
+1933,2024-04-04,Do E!,Trung,Thực phẩm,Gạo ST25,1,140.04,140.04
+1934,13-25-2025,Luu F ,,Thực phẩm,###,6,194.69,error
+1935,03/05/2024,Dang G@,Nam,Điện tử,TV Samsung,9,84.07,756.63
+1936,2024-06-25,Tran Thi B,Trung,Văn phòng phẩm,###,9,91.17,820.53
+1937,2025/13/40,Pham D,Nam,Văn phòng phẩm,Bút bi Thiên Long,7,172.39,1206.73
+1938,13-25-2025,Pham D123,,Văn phòng phẩm,Sổ tay,1,missing,error
+1939,2025/13/40,Nguyen Van A ,Bắc,Điện tử,Laptop Asus,8,195.03,1560.24
+1940,13-25-2025,Tran Thi B#,,Văn phòng phẩm,None,5,76.92,384.6
+1941,2024-12-29,Nguyen Van A#,,Thực phẩm,Snack khoai tây,7,38.87,272.09
+1942,2024-10-13,Nguyen Van A@,Trung,Điện tử,Tai nghe Sony,9,-10.5,-94.5
+1943,02-25-2024,Dang G#,Nam,Điện tử,Tai nghe Sony,4,96.97,387.88
+1025,2025/13/40,Nguyen Van A ,,Điện tử,Điện thoại Oppo,10,106.29,1062.9
+1945,07-22-2024,Tran Thi B,Trung,Nội thất,Đèn ngủ,2,59.59,119.18
+1946,04-10-2024,Pham D!,,Thời trang,Quần jeans,7,196.94,1378.58
+1947,13-25-2025,Do E!,,Thực phẩm,Nước mắm Nam Ngư,10,51.46,
+1948,10-01-2024,Pham D#,Trung,Thời trang,Giày sneaker,4,138.17,552.68
+1949,13-25-2025,Luu F123,Nam,Văn phòng phẩm,Sổ tay,10,26.32,263.2
+1950,03-09-2024,Nguyen Van A ,Nam,Nội thất,Đèn ngủ,5,102.1,error
+1951,01-02-2024,Bui H123,Trung,Thực phẩm,Nước mắm Nam Ngư,5,157.47,787.35
+1952,2024-01-21,Le Van C@,,Điện tử,Tai nghe Sony,-5,164.86,-824.3
+1953,13-25-2025,Tran Thi B ,,Thực phẩm,Snack khoai tây,5,50.1,250.5
+1954,2025/26/02,Do E123,,Điện tử,Tai nghe Sony,5,69.39,346.95
+1955,04-01-2025,Pham D!,Nam,Thực phẩm,Snack khoai tây,8,184.73,1477.84
+1956,2025/13/40,Bui H123,,Thực phẩm,Nước mắm Nam Ngư,13,117.63,1529.19
+1100,2024/01/06,Tran Thi B,,Văn phòng phẩm,,8,161.3,1290.4
+1958,2024-09-11,Nguyen Van A ,,Điện tử,TV Samsung,2,missing,error
+1959,29/10/2024,Bui H#,,Thực phẩm,Gạo ST25,9,39.93,
+1960,13-25-2025,Nguyen Van A#,Bắc,Điện tử,Điện thoại Oppo,6,92.62,555.72
+1961,2025/22/04,Do E#,Trung,Điện tử,Tai nghe Sony,7,95.16,666.12
+1962,06/01/2024,Nguyen Van A!,Trung,Thực phẩm,Snack khoai tây,2,150.0,300.0
+1963,2025/13/40,Dang G#,,Văn phòng phẩm,,-5,169.49,-847.45
+1964,13-25-2025,Do E,,Thời trang,Túi xách,7,146.92,1028.44
+1965,2025/05/02,Do E!,,Nội thất,Kệ tivi,4,44.88,179.52
+1966,09-07-2024,Bui H,,Văn phòng phẩm,Kẹp giấy,9,199.13,1792.17
+1967,2024/03/09,Luu F,,Văn phòng phẩm,Bút bi Thiên Long,7,109.79,768.53
+1968,04-18-2024,Le Van C123,,Nội thất,Ghế sofa,8,351.62,2812.96
+1969,2024-03-01,Dang G123,,Thực phẩm,Gạo ST25,5,131.79,658.95
+1970,2024/09/09,Le Van C ,Nam,Nội thất,Đèn ngủ,4,42.3,169.2
+1971,20/06/2024,Do E!,,Thời trang,Giày sneaker,5,113.36,566.8
+1972,10-30-2024,Nguyen Van A!,Bắc,Thời trang,Áo sơ mi,8,187.69,1501.52
+1973,13-25-2025,Do E ,,Nội thất,Đèn ngủ,1,90.73,90.73
+1974,2024-04-24,Luu F#,,Thời trang,Áo sơ mi,7,34.39,240.73
+1975,13-25-2025,Luu F ,Nam,Văn phòng phẩm,Giấy A4,5,43.12,215.6
+1976,2024/13/04,Le Van C,Trung,Nội thất,Kệ tivi,7,164.09,1148.63
+1977,07/07/2024,Tran Thi B#,,Văn phòng phẩm,Kẹp giấy,-5,192.29,-961.45
+1978,13-25-2025,Dang G#,,Thời trang,Áo sơ mi,8,99.67,error
+1979,2024-09-24,Pham D123,Bắc,Văn phòng phẩm,Giấy A4,3,33.38,100.14
+1980,2025/13/40,Dang G@,Nam,Điện tử,Tai nghe Sony,7,80.39,562.73
+1017,2025/13/40,Le Van C ,,Văn phòng phẩm,Kẹp giấy,4,112.4,449.6
+1982,07-17-2024,Pham D,Trung,Thời trang,Giày sneaker,1,48.46,48.46
+1983,2024/16/05,Pham D123,,Thực phẩm,Trà sữa chai,7,missing,error
+1984,08-08-2024,Nguyen Van A ,,Văn phòng phẩm,###,8,132.03,1056.24
+1985,13-25-2025,Pham D@,Trung,Nội thất,None,10,416.76,4167.6
+1986,10-28-2024,Do E123,,Nội thất,Kệ tivi,6,missing,error
+1987,20/05/2024,Do E,,Văn phòng phẩm,Sổ tay,10,33.64,336.4
+1988,2025/13/40,Nguyen Van A#,,Nội thất,Đèn ngủ,6,76.62,1189.98
+1989,06/06/2024,Nguyen Van A,,Thời trang,None,1,21.64,21.64
+1990,27/04/2025,Tran Thi B,,Nội thất,Ghế sofa,10,54.43,544.3
+1991,2025/13/40,Bui H!,,Nội thất,Bàn gỗ,4,85.01,
+1992,2025/13/40,Le Van C@,,Nội thất,Ghế sofa,2,120.56,1533.41
+1993,13-25-2025,Nguyen Van A,,Nội thất,Kệ tivi,8,30.79,246.32
+1994,13-25-2025,Nguyen Van A,,Nội thất,??,10,192.4,1924.0
+1040,11-27-2024,Do E!,Trung,Nội thất,Đèn ngủ,-5,193.67,
+1996,2024-07-02,Bui H#,Nam,Điện tử,Laptop Asus,6,59.54,357.24
+1058,08/10/2024,Do E!,,Điện tử,Điện thoại Oppo,9,168.87,1519.83
+1089,2025/13/40,Luu F,,Thực phẩm,Nước mắm Nam Ngư,1,131.32,131.32
+1999,2025/13/40,Do E,Trung,Thời trang,None,4,51.69,206.76

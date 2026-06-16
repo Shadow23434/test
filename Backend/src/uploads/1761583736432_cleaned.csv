@@ -1,0 +1,11 @@
+OrderID,Date,CustomerName,Email,Phone,Address,Product,Qty,UnitPrice,Currency,Total,PaymentMethod,Status,Notes
+1001,2025-01-03,"Nguyễn Văn A",nguyenvana@gmail.com,0912345678,"Hà Nội, Q. Hoàn Kiếm","Áo thun - đỏ",2,100000,VND,200000,Cash,"Đã giao",
+1002,03/01/2025,"Le Thi B","lethi.b@ gmai.com","+84 912 345 679","HCM - Q1, Đường Lý Tự Trọng","Ao thun",1,100.000,₫,,Momo,delivered,"không có hoá đơn"
+1003,"2025-01-04 14:30","TRẦN C",tranc@EXAMPLE.COM,"(+84) 913-000-000","Da Nang; Sơn Trà","T-Shirt (M)",two,10USD,USD,20,Card,completed,"giao sáng 4/1"
+,2025/01/05,"Phạm D",pham.d@mail,0912-333-444,"Hà Nội - Ba Đình",Áo,1,120000,VNĐ,120000,COD,"Chưa giao","sđt thuê bao"
+1005,"5 Jan 2025","Nguyen E",nguyene@mail.com,0912.444.555,"TP HCM, Q3","Áo thun size M",2,100000,VND,200000,"Bank transfer","Đã giao",
+1006,2025-01-06,"Anh F",anhf@company.com,84915555555,"Hà Nội / Cầu Giấy","Áo Thun - Xanh",1,100k,VND,100000,"Credit Card",Delivered,"khách yêu cầu gấp"
+1007,01-07-2025,"Ms. G",msg@@mail.com,0912-66-7777,"HCM,Q.7","Áo Thun",1,"$10",USD,10,Paypal,returned,"email sai, trả hàng"
+1008,2025.01.08,"Tran H",tran.h@mail.com,"0123 456 789","Hòa Bình - xã Y","AO THUN - ĐEN",3,100000,VND,300000,COD,"Đã giao","Ghi chú: giao 9h-12h"
+1009,9/1/2025,"Ngô I",ngoi@mail.com,"(+84)912345000","Q.9, TP HCM","Áo thun, đỏ",1,100.000,VND,100000,Cash,Pending,
+1010,2025-01-10T09:00:00Z,"Phan J",phan.j@mail.com,091-234-00-11,"123/45 Trần Phú, Hà Nội","Áo thun - đỏ - size L",1,100000,VND,100000,"Chuyển khoản","Hoàn thành",

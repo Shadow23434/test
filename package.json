@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "express-validator": "^7.3.0",
+    "react-hot-toast": "^2.6.0"
+  }
+}

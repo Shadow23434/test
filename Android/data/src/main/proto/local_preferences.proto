@@ -1,0 +1,39 @@
+syntax = "proto3";
+
+option java_package = "com.ai.note.data";
+option java_multiple_files = true;
+
+message LocalPreferences {
+  bool switch = 1;
+
+  message PersonEntity {
+    string name = 1;
+    int32 age = 2;
+  }
+  PersonEntity personEntity = 2;
+
+  string accessToken = 3;
+  string refreshToken = 4;
+
+  message UserProfileEntity {
+    string user_id = 1;
+    string gmail = 2;
+    string full_name = 3;
+    string phone = 4;
+    string date = 5;
+  }
+  UserProfileEntity userProfile = 5;
+
+  message EmployeeEntity {
+    string id = 1;
+    string name = 2;
+    string date_of_birth = 3;
+    int32 platform = 4;
+    string uid_platform = 5;
+    string user_id = 6;
+    string created_at = 7;
+    string updated_at = 8;
+  }
+  repeated EmployeeEntity employees = 6;
+}
+

@@ -1,0 +1,292 @@
+[versions]
+agp = "8.11.1"
+desugar_jdk_libs = "2.1.5"
+javaxInject = "1"
+kotlin = "2.2.20"
+coreKtx = "1.17.0"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+appcompat = "1.7.1"
+material = "1.13.0"
+activity = "1.11.0"
+constraintlayout = "2.2.1"
+jetbrainsKotlinJvm = "2.2.20"
+lifecycleService = "2.9.3"
+firebasePerf = "20.1.2"
+#KotlinCoroutines
+kotlinx-coroutines = "1.10.2"
+
+#DaggerHilt
+daggerHilt = "2.57.1"
+
+#Retrofit, OkHttp, Moshi
+okhttp3-core = "5.1.0"
+okhttp3-logging-intercepter = "5.1.0"
+retrofit = "3.0.0"
+moshi = "1.15.2"
+
+#KSP (Kotlin Symbol Processing)
+ksp = "2.2.20-2.0.3"
+
+#AndroidX Fragment
+androidx-fragment = "1.8.9"
+
+#Timber
+timber = "5.0.1"
+
+# AndroidX Lifecycle
+androidx-lifecycle = "2.9.3"
+
+# AndroidX Navigation
+androidx-navigation = "2.9.4"
+
+# AndroidX RecyclerView
+androidx-recyclerview = "1.4.0"
+
+# AndroidX Room
+androidx-room = "2.7.2"
+
+androidx-startup = "1.2.0"
+
+# Michael Bull Kotlin Result Library (Monad, Result, Functional Programming)
+michael-bull-kotlin-result = "2.1.0"
+
+# Code Quality, Linting, and Formatting
+detekt = "1.23.8"
+dokka = "1.8.20"
+kotlinx-kover = "0.9.1"
+ktlint = "1.0.0"
+spotless = "7.2.1"
+
+# MultiDex
+multiDex = "2.0.1"
+
+# Lottie Animation
+lottie = "6.6.7"
+
+# Glide
+glide = "5.0.5"
+
+# AndroidX Datastore and KotlinLite for Proto DataStore
+datastore = "1.1.7"
+google-protobuf = "4.32.1"
+google-kotlinLite = "4.32.1"
+
+androidx-benchmark = "1.4.1"
+translate = "17.0.3"
+mlkit = "16.0.1"
+gmsPlugin = "4.4.2"
+firebaseBom = "34.0.0"
+firebaseCrashlyticsPlugin = "3.0.3"
+firebasePerfPlugin = "1.4.2"
+uiautomator = "2.3.0"
+benchmarkMacroJunit4 = "1.4.1"
+profileinstaller = "1.4.1"
+
+# Jetpack Compose
+compose-bom = "2025.09.00"
+compose-compiler = "1.5.15"
+activity-compose = "1.11.0"
+navigation-compose = "2.9.4"
+hilt-navigation-compose = "1.3.0"
+accompanist-swiperefresh = "0.36.0"
+coil-compose = "2.7.0"
+
+datetimeKtx = "0.6.2"
+plugin-protobuf = "0.9.5"
+annotationJvm = "1.9.1"
+
+[libraries]
+# Core Android
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+androidx-constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+androidx-fragment = { module = "androidx.fragment:fragment-ktx", version.ref = "androidx-fragment" }
+androidx-lifecycle-service = { group = "androidx.lifecycle", name = "lifecycle-service", version.ref = "lifecycleService" }
+androidx-swiperefreshlayout = { group = "androidx.swiperefreshlayout", name = "swiperefreshlayout", version = "1.1.0" }
+
+desugar_jdk_libs = { module = "com.android.tools:desugar_jdk_libs", version.ref = "desugar_jdk_libs" }
+
+# Testing for Android
+firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebaseBom" }
+firebase-perf = { module = "com.google.firebase:firebase-perf" }
+firebase-crashlytics = { module = "com.google.firebase:firebase-crashlytics" }
+firebase-analytics = { module = "com.google.firebase:firebase-analytics" }
+javax-inject = { module = "javax.inject:javax.inject", version.ref = "javaxInject" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+androidx-fragment-testing = { module = "androidx.fragment:fragment-testing", version.ref = "androidx-fragment" }
+
+# Material Design
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+
+# Kotlin Coroutines
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines" }
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlinx-coroutines" }
+
+# Dagger Hilt
+dagger-hilt-core = { module = "com.google.dagger:hilt-core", version.ref = "daggerHilt" }
+dagger-hilt-android = { module = "com.google.dagger:hilt-android", version.ref = "daggerHilt" }
+dagger-hilt-compiler = { module = "com.google.dagger:hilt-compiler", version.ref = "daggerHilt" }
+dagger-hilt-android-testing = { module = "com.google.dagger:hilt-android-testing", version.ref = "daggerHilt" }
+
+# AndroidX-Lifecycle
+androidx-lifecycle-viewmodel = { module = "androidx.lifecycle:lifecycle-viewmodel-ktx", version.ref = "androidx-lifecycle" }
+androidx-lifecycle-viewmodel-savedstate = { module = "androidx.lifecycle:lifecycle-viewmodel-savedstate", version.ref = "androidx-lifecycle" }
+androidx-lifecycle-runtime = { module = "androidx.lifecycle:lifecycle-runtime-ktx", version.ref = "androidx-lifecycle" }
+androidx-lifecycle-livedata = { module = "androidx.lifecycle:lifecycle-livedata-ktx", version.ref = "androidx-lifecycle" }
+androidx-lifecycle-common = { module = "androidx.lifecycle:lifecycle-common-java8", version.ref = "androidx-lifecycle" }
+
+# AndroidX-Navigation
+androidx-navigation-fragment-ktx = { module = "androidx.navigation:navigation-fragment-ktx", version.ref = "androidx-navigation" }
+androidx-navigation-ui-ktx = { module = "androidx.navigation:navigation-ui-ktx", version.ref = "androidx-navigation" }
+
+# AndroidX-Room
+androidx-room-runtime = { module = "androidx.room:room-runtime", version.ref = "androidx-room" }
+androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref = "androidx-room" }
+androidx-room-ktx = { module = "androidx.room:room-ktx", version.ref = "androidx-room" }
+
+# AndroidX-RecyclerView
+androidx-recyclerview = { module = "androidx.recyclerview:recyclerview", version.ref = "androidx-recyclerview" }
+
+# AndroidX-Startup
+androidx-startup = { module = "androidx.startup:startup-runtime", version.ref = "androidx-startup" }
+
+# Retrofit and OkHttp
+okhttp3-core = { module = "com.squareup.okhttp3:okhttp", version.ref = "okhttp3-core" }
+okhttp3-logging-intercepter = { module = "com.squareup.okhttp3:logging-interceptor", version.ref = "okhttp3-logging-intercepter" }
+retrofit-core = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
+retrofit-converter-moshi = { module = "com.squareup.retrofit2:converter-moshi", version.ref = "retrofit" }
+moshi = { module = "com.squareup.moshi:moshi", version.ref = "moshi" }
+moshi-kotlin = { module = "com.squareup.moshi:moshi-kotlin", version.ref = "moshi" }
+
+# Michael Bull Kotlin Result Library, Monad, Result, Functional Programming
+michael-bull-kotlin-result = { module = "com.michael-bull.kotlin-result:kotlin-result", version.ref = "michael-bull-kotlin-result" }
+michael-bull-kotlin-result-coroutines = { module = "com.michael-bull.kotlin-result:kotlin-result-coroutines", version.ref = "michael-bull-kotlin-result" }
+
+# Timber
+timber = { module = "com.jakewharton.timber:timber", version.ref = "timber" }
+multiDex = { module = "androidx.multidex:multidex", version.ref = "multiDex" }
+androidx-uiautomator = { group = "androidx.test.uiautomator", name = "uiautomator", version.ref = "uiautomator" }
+androidx-benchmark-macro-junit4 = { group = "androidx.benchmark", name = "benchmark-macro-junit4", version.ref = "benchmarkMacroJunit4" }
+androidx-profileinstaller = { group = "androidx.profileinstaller", name = "profileinstaller", version.ref = "profileinstaller" }
+
+#Lottie Animation
+lottie = { module = "com.airbnb.android:lottie", version.ref = "lottie" }
+
+# Glide
+glide = { module = "com.github.bumptech.glide:glide", version.ref = "glide" }
+glide-compiler = { module = "com.github.bumptech.glide:ksp", version.ref = "glide" }
+glide-intergration = { module = "com.github.bumptech.glide:okhttp3-integration", version.ref = "glide" }
+
+# Code Quality, Linting, and Formatting
+detekt = { module = "io.gitlab.arturbosch.detekt:detekt-formatting", version.ref = "detekt" }
+
+# AndroidX Datastore and KotlinLite for Proto DataStore
+androidx-datastore = { module = "androidx.datastore:datastore", version.ref = "datastore" }
+javaLite = { module = "com.google.protobuf:protobuf-javalite", version.ref = "google-protobuf" }
+kotlinLite = { module = "com.google.protobuf:protobuf-kotlin-lite", version.ref = "google-kotlinLite" }
+google-protobuf-protoc = { module = "com.google.protobuf:protoc", version.ref = "google-protobuf" }
+
+# DateTime KotlinX
+kotlinx-datetime = { module = "org.jetbrains.kotlinx:kotlinx-datetime", version.ref = "datetimeKtx" }
+
+# Jetpack Compose
+compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "compose-bom" }
+compose-ui = { group = "androidx.compose.ui", name = "ui" }
+compose-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+compose-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+compose-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+compose-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+compose-material-icons-extended = { group = "androidx.compose.material", name = "material-icons-extended" }
+activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activity-compose" }
+lifecycle-viewmodel-compose = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-compose", version.ref = "androidx-lifecycle" }
+navigation-compose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navigation-compose" }
+hilt-navigation-compose = { group = "androidx.hilt", name = "hilt-navigation-compose", version.ref = "hilt-navigation-compose" }
+accompanist-swiperefresh = { group = "com.google.accompanist", name = "accompanist-swiperefresh", version.ref = "accompanist-swiperefresh" }
+coil-compose = { group = "io.coil-kt", name = "coil-compose", version.ref = "coil-compose" }
+translate = { module = "com.google.mlkit:translate", version.ref = "translate" }
+mlkit-text-recognition = { group = "com.google.mlkit", name = "text-recognition", version.ref = "mlkit" }
+mlkit-text-recognition-devanagari = { group = "com.google.mlkit", name = "text-recognition-devanagari", version.ref = "mlkit" }
+mlkit-text-recognition-korean = { group = "com.google.mlkit", name = "text-recognition-korean", version.ref = "mlkit" }
+mlkit-text-recognition-japanese = { group = "com.google.mlkit", name = "text-recognition-japanese", version.ref = "mlkit" }
+mlkit-text-recognition-chinese = { group = "com.google.mlkit", name = "text-recognition-chinese", version.ref = "mlkit" }
+androidx-annotation-jvm = { group = "androidx.annotation", name = "annotation-jvm", version.ref = "annotationJvm" }
+
+[bundles]
+retrofit-okhttp3 = [
+  "okhttp3-core",
+  "okhttp3-logging-intercepter",
+  "retrofit-core",
+  "retrofit-converter-moshi"
+]
+moshi = [
+  "moshi",
+  "moshi-kotlin"
+]
+
+androidx-lifecycle = [
+  "androidx-lifecycle-viewmodel",
+  "androidx-lifecycle-runtime",
+  "androidx-lifecycle-livedata",
+  "androidx-lifecycle-common",
+  "androidx-lifecycle-viewmodel-savedstate"
+]
+androidx-navigation = [
+  "androidx-navigation-fragment-ktx",
+  "androidx-navigation-ui-ktx"
+]
+kotlinx-coroutines = [
+  "kotlinx-coroutines-core",
+  "kotlinx-coroutines-android"
+]
+
+michael-kotlin-result = [
+  "michael-bull-kotlin-result",
+  "michael-bull-kotlin-result-coroutines"
+]
+
+compose = [
+  "compose-ui",
+  "compose-ui-graphics",
+  "compose-ui-tooling-preview",
+  "compose-material3",
+  "compose-material-icons-extended",
+  "activity-compose",
+  "lifecycle-viewmodel-compose",
+  "navigation-compose",
+  "hilt-navigation-compose",
+  "accompanist-swiperefresh",
+  "coil-compose"
+]
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+jetbrains-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+jetbrains-kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "jetbrainsKotlinJvm" }
+
+androidx-navigation-safeargs-kotlin = { id = "androidx.navigation.safeargs.kotlin", version.ref = "androidx-navigation" }
+
+kotlin-parcelize = { id = "org.jetbrains.kotlin.plugin.parcelize", version.ref = "kotlin" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+
+dagger-hilt-android = { id = "com.google.dagger.hilt.android", version.ref = "daggerHilt" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+
+gradle-spotless = { id = "com.diffplug.gradle.spotless", version.ref = "spotless" }
+detekt = { id = "io.gitlab.arturbosch.detekt", version.ref = "detekt" }
+kotlinx-kover = { id = "org.jetbrains.kotlinx.kover", version.ref = "kotlinx-kover" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+baselineprofile = { id = "androidx.baselineprofile", version.ref = "androidx-benchmark" }
+android-test = { id = "com.android.test", version.ref = "agp" }
+
+google-protobuf = { id = "com.google.protobuf", version.ref = "plugin-protobuf" }
+#Google Services
+gms = { id = "com.google.gms.google-services", version.ref = "gmsPlugin" }
+firebase-crashlytics-plugin = { id = "com.google.firebase.crashlytics", version.ref = "firebaseCrashlyticsPlugin" }
+firebase-perf = { id = "com.google.firebase.firebase-perf", version.ref = "firebasePerfPlugin" }

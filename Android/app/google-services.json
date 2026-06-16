@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "766553917196",
+    "project_id": "auto-8e6ec",
+    "storage_bucket": "auto-8e6ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:766553917196:android:e8ab99bf0e0960b5be6b29",
+        "android_client_info": {
+          "package_name": "com.ai.note.taker.voice.recorder.master"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSCnICOTcZ-D8XLW9-i_mJuQfRz72zQq8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
